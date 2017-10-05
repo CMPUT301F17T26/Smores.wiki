@@ -11,12 +11,12 @@ As a participant, I want to add a new type of habit, giving it a brief title, re
 * **Precondition:** Owner knows the name and description of session. 
 * **Postcondition:** A new habit is added to the system.
 * **Basic Flow:**  
- 1 - Owner navigates to the Habit list.
- 2 - Owner selects the Add Habit button.
+ 1 - Owner navigates to the Habit list.  
+<p> 2 - Owner selects the Add Habit button.  
  3 - Owner enters title, reason and date to start fields.  
- 4 - Owner selects the Save Habit button.
- 5 - System verfies the fields are filled in. 
- 6 - System adds the new habit to its list of existing habits.  
+ 4 - Owner selects the Save Habit button.  
+ 5 - System verfies the fields are filled in.   
+ 6 - System adds the new habit to its list of existing habits.    
 * **Exceptions**
  5 - If some or all fields are not filled in, the system informs the user to complete the required fields.
  6 - If there is no server connection, a local copy is stored. WHen a server connection is restablished, the local copy is uploaded.  
