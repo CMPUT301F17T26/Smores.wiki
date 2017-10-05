@@ -17,7 +17,7 @@ As a participant, I want to add a new type of habit, giving it a brief title, re
  4 - Owner selects the Save Habit button.    
  5 - System verfies the fields are filled in.     
  6 - System adds the new habit to its list of existing habits.      
-* **Exceptions**  
+* **Exceptions:**  
  5 - If some or all fields are not filled in, the system informs the user to complete the required fields.  
  6 - If there is no server connection, a local copy is stored. WHen a server connection is restablished, the local copy is uploaded.    
 
