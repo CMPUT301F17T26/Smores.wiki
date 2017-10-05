@@ -18,8 +18,8 @@ As a participant, I want to add a new type of habit, giving it a brief title, re
  5 - System verfies the fields are filled in.     
  6 - System adds the new habit to its list of existing habits.      
 * **Exceptions**
- 5 - If some or all fields are not filled in, the system informs the user to complete the required fields.
- 6 - If there is no server connection, a local copy is stored. WHen a server connection is restablished, the local copy is uploaded.  
+ 5 - If some or all fields are not filled in, the system informs the user to complete the required fields.  
+ 6 - If there is no server connection, a local copy is stored. WHen a server connection is restablished, the local copy is uploaded.    
 
 ###US 01.02.01
 As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
