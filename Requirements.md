@@ -8,7 +8,7 @@ As a participant, I want to add a new type of habit, giving it a brief title, re
 * **Participating Actors:** Owner
 * **Goal:** Add a new habit to the system.  
 * **Trigger:** Owner selects the Add Habit button.
-* **Precondition:** Owner knows the name and description of session. 
+* **Precondition:** Owner knows the title, reason and date to start.   
 * **Postcondition:** A new habit is added to the system.
 * **Basic Flow:**  
  1 - Owner navigates to the Habit list.    
