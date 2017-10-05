@@ -17,26 +17,26 @@ As a participant, I want to add a new type of habit, giving it a brief title, re
  4 - Owner selects the Save Habit button.    
  5 - System verfies the fields are filled in.     
  6 - System adds the new habit to its list of existing habits.      
-* **Exceptions**
+* **Exceptions**  
  5 - If some or all fields are not filled in, the system informs the user to complete the required fields.  
  6 - If there is no server connection, a local copy is stored. WHen a server connection is restablished, the local copy is uploaded.    
 
-###US 01.02.01
+###US 01.02.01  
 As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
 
-###US 01.03.01
+###US 01.03.01  
 As a participant, I want to view a given habit and its details.
 
-###US 01.04.01
+###US 01.04.01  
 As a participant, I want to edit the details of a habit of mine.
 
-###US 01.05.01
+###US 01.05.01  
 As a participant, I want to delete a habit of mine.
 
-###US 01.06.01
+###US 01.06.01  
 As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.
 
-###US 01.07.01
+###US 01.07.01  
 As a participant, I want to see what habits I need to do today.
 
 ###US 01.08.01
