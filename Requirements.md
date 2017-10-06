@@ -24,6 +24,22 @@ As a participant, I want to add a new type of habit, giving it a brief title, re
 ### US 01.02.01  
 As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
 
+**Use Case Name** Set days of the week
+* **Participating Actors:** Owner
+* **Goal:** Add specific days to a habit
+* **Trigger:** Owner selects edit button on Habit.
+* **Precondition:** Owner knows the days of habit 
+* **Postcondition:** A new plan is added to the specific days of the week
+* **Basic Flow:**  
+1 - Owner navigates to the Habit list.      
+2 - Owner selects a specific habit.      
+3 - Owner selects edit button.    
+4 - Owner selects days of the week.    
+5 - System saves specific days to habit.    
+6 - System returns user to Habit list.     
+* **Exceptions:**   
+5 - If there is no server connection, a local copy is stored. WHen a server connection is restablished, the local copy is uploaded. 
+
 ### US 01.03.01  
 As a participant, I want to view a given habit and its details.
 
