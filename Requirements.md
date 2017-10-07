@@ -114,10 +114,10 @@ As a participant, I want to optionally attach my current location to a habit eve
 * **Participating Actors:** Owner    
 * **Goal:** Add a location to a habit event.    
 * **Trigger:** Owner completes US 02.01.01    
-* **Precondition:** 
+* **Precondition:** Owner adds a habit to the Habit Event list. (US 02.01.01)    
 * **Postcondition:** A new habit event with a location is added to the system.    
 * **Basic Flow:**  
- 1 - Owner adds a habit to the Habit Event list. (US 02.01.01)    
+ 1 - Owner selects the save button on a new Habit Event they are creating.
  2 - System asks user if they would like to add their current location to the habit.    
  3 - User selects Yes.    
  4 - System adds the current location to the habit event.    
@@ -126,6 +126,16 @@ As a participant, I want to optionally attach my current location to a habit eve
 
 ### US 06.02.01  
 As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.
+
+**Use Case Name** View map of Habit Events    
+* **Participating Actors:** Owner    
+* **Goal:** Add a location to a habit event.    
+* **Trigger:** Owner completes US 02.01.01    
+* **Precondition:** Owner is on the Habit History page.
+* **Postcondition:** Owner is on the map page with indicators for their Habit Events.
+* **Basic Flow:**  
+ 1 - Owner selects the View Map button.    
+ 2 - System displays map and marks locations of the owner's Habit Events.    
 
 ### US 06.03.01  
 As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
