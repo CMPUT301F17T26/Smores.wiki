@@ -117,7 +117,7 @@ As a participant, I want to optionally attach my current location to a habit eve
 * **Precondition:** Owner adds a habit to the Habit Event list. (US 02.01.01)    
 * **Postcondition:** A new habit event with a location is added to the system.    
 * **Basic Flow:**  
- 1 - Owner selects the save button on a new Habit Event they are creating.
+ 1 - Owner selects the save button on a new Habit Event they are creating.    
  2 - System asks user if they would like to add their current location to the habit.    
  3 - User selects Yes.    
  4 - System adds the current location to the habit event.    
@@ -129,8 +129,8 @@ As a participant, I want to see a map of the habit events (that have locations) 
 
 **Use Case Name** View map of Habit Events    
 * **Participating Actors:** Owner    
-* **Goal:** Add a location to a habit event.    
-* **Trigger:** Owner completes US 02.01.01    
+* **Goal:** View map of locations of Habit Events.    
+* **Trigger:** Owner selects the View Map button.    
 * **Precondition:** Owner is on the Habit History page.
 * **Postcondition:** Owner is on the map page with indicators for their Habit Events.
 * **Basic Flow:**  
@@ -139,6 +139,16 @@ As a participant, I want to see a map of the habit events (that have locations) 
 
 ### US 06.03.01  
 As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
+
+**Use Case Name** Show locations of followed users.    
+* **Participating Actors:** Owner    
+* **Goal:** View locations of followed participants on map.    
+* **Trigger:** Owner selects View Friends checkbox.    
+* **Precondition:** Owner is on the map page.    
+* **Postcondition:** Map page displays indicators for locations of followed participants.    
+* **Basic Flow:**    
+ 1 - Owner selects View Friends checkbox.    
+ 2 - System displays indicators for locations of followed participants on the map page.    
 
 ### US 06.04.01  
 As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
