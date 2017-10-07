@@ -122,3 +122,15 @@ As a participant, I want to highlight habit events of mine or by participants I 
 ## Offline Behavior  
 ### US 07.01.01  
 As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
+
+**Use Case Name** Update after being offline
+* **Participating Actors:** Owner
+* **Goal:** Synchronize local changes after restoring connection.  
+* **Trigger:** Owner adds, edits, or deletes a habit.  
+* **Precondition:** Owner knows the title, reason and date to start.   
+* **Postcondition:** The local changes are synchronized to the server.
+* **Basic Flow:**  
+ 1 - Owner adds, edits, or deletes a habit.    
+ 2 - System can not push changes to server.    
+ 3 - System stores the changes locally in a file.    
+ 4 - When connectivity is restored, system pushes the changes to the server.    
