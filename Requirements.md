@@ -100,6 +100,23 @@ As a participant, I want to filter my habit history list to show only habit even
 ### US 05.01.01  
 As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
 
+**Use Case Name** Send a friend request.
+* **Participating Actors:** Owner, Friend
+* **Goal:** Request a friendship of another user.  
+* **Trigger:** Owner selects the Add Friend button.    
+* **Precondition:** Owner knows the identifier of the friend.    
+* **Postcondition:** The friend has received the request.
+* **Basic Flow:**  
+ 1 - Owner navigates to the Social tab.    
+ 2 - Owner selects the Add Friend button.    
+ 3 - Owner enters the friend's identifier.    
+ 4 - System verifies that the identifier is an existing user.    
+ 5 - System sends a friend request to the friend.     
+ 6 - System notifies the Owner that the request has been sent.    
+* **Exceptions:**  
+ 4 - If no internet connection is possible, the system notifies that this feature is unavailable and to try again later.
+ 4 - If no user exists with the given identifier, the system notifies the user, and prompts for a new identifier.    
+
 ### US 05.02.01  
 As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
 
