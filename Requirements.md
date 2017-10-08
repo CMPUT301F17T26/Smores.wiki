@@ -120,6 +120,20 @@ As a participant, I want to ask another participant to follow the statuses of al
 ### US 05.02.01  
 As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
 
+**Use Case Name** Accept a friend request.
+* **Participating Actors:** Owner, Friend
+* **Goal:** Accept a friend request that has been sent.
+* **Trigger:** Owner opens the app.    
+* **Precondition:** Another user has sent a friend request to Owner.    
+* **Postcondition:** A friendship is established between Owner and friend.
+* **Basic Flow:**  
+ 1 - Owner opens the app.    
+ 2 - System displays the friend request with friend's identifier.    
+ 3 - Owner selects Accept.    
+ 4 - System records friendship for both users.    
+* **Exceptions:**  
+ 3 - If Owner selects Cancel, the system removes the prompt and does not record anything.    
+
 ### US 05.03.01  
 As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
 
