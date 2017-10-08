@@ -137,6 +137,19 @@ As a participant, I want to grant another participant permission to follow the s
 ### US 05.03.01  
 As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
 
+**Use Case Name** View friends' events.
+* **Participating Actors:** Owner
+* **Goal:** See a list of habit statuses for friends.
+* **Trigger:** Owner navigates to Social tab.    
+* **Precondition:** Another user has sent a friend request to Owner.    
+* **Postcondition:** Owner is able to view Habit Events of friends.
+* **Basic Flow:**  
+ 1 - System displays list of friends.    
+ 2 - Owner selects a friend.    
+ 3 - System expands list to show Habit Events for the selected user, the most recent Event of each Habit.        
+* **Exceptions:**  
+ Pre - If Owner has no friends, system displays a suitable message (instead of an empty list).    
+
 ## Geolocation and Maps  
 ### US 06.01.01  
 As a participant, I want to optionally attach my current location to a habit event.
