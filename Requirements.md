@@ -153,6 +153,16 @@ As a participant, I want to see a map of the recent habit events (that have loca
 ### US 06.04.01  
 As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
 
+**Use Case Name** Highlight nearby Habit Events    
+* **Participating Actors:** Owner    
+* **Goal:** Highlight Habit Events within 5 km of current location.    
+* **Trigger:** Owner selects Nearby checkbox.    
+* **Precondition:** Owner is on the map page.    
+* **Postcondition:** Map page removes indicators for habit events further than 5 km away.    
+* **Basic Flow:**  
+ 1 - Owner selects Nearby checkbox.    
+ 2 - System displays only indicators for Habit Events within 5 km from the current location.    
+
 ## Offline Behavior  
 ### US 07.01.01  
 As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
