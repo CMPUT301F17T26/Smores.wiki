@@ -85,6 +85,23 @@ As a system administrator, I want the storage for each photographic image to be 
 ### US 03.01.01  
 As a participant, I want to be uniquely identifiable.
 
+**Use Case Name** Create unique identifier
+* **Participating Actors:** Owner  
+* **Goal:** Owner can be uniquely identified from other users.    
+* **Trigger:** Owner opens the app for the first time.    
+* **Precondition:** Owner has not opened the app before.    
+* **Postcondition:** Owner has a unique identifier.    
+* **Basic Flow:**  
+ 1 - Owner opens the app.    
+ 2 - System has no saved identifier.    
+ 3 - System asks Owner to enter an identifier.    
+ 4 - System verifies that the identifier is not in use by another user.    
+ 5 - System records identifier remotely and locally.    
+ 6 - System brings Owner to the Today tab.    
+* **Exceptions:**  
+ 4 - If no internet connection is possible, the system asks that the user create their identifier when a connection is possible.    
+ 4 - If the identifier is already in use, system asks the user to enter a new identifier.    
+
 ## Habit History    
 
 ### US 04.01.01  
@@ -114,7 +131,7 @@ As a participant, I want to ask another participant to follow the statuses of al
  5 - System sends a friend request to the friend.     
  6 - System notifies the Owner that the request has been sent.    
 * **Exceptions:**  
- 4 - If no internet connection is possible, the system notifies that this feature is unavailable and to try again later.
+ 4 - If no internet connection is possible, the system notifies that this feature is unavailable and to try again later.    
  4 - If no user exists with the given identifier, the system notifies the user, and prompts for a new identifier.    
 
 ### US 05.02.01  
