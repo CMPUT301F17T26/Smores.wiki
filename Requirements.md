@@ -78,6 +78,20 @@ As a participant, I want to edit the details of a habit of mine.
 ### US 01.05.01  
 As a participant, I want to delete a habit of mine.
 
+**Use Case Name** Delete a Habit
+* **Participating Actors:** Owner
+* **Goal:** Delete a specific Habit from the system.  
+* **Trigger:** Owner selects the Delete Habit button.
+* **Precondition:** Owner knows which Habit they wish to delete.    
+* **Postcondition:** The Habit is deleted from the System.    
+* **Basic Flow:**  
+ 1 - Owner navigates to the Habit list.    
+ 2 - Owner selects the Habit they wish to delete.    
+ 3 - Owner selects the Delete Habit button.    
+ 4 - System deletes habit from Habit List.    
+* **Exceptions:**  
+ 4 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.
+
 ### US 01.06.01  
 As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.
 
