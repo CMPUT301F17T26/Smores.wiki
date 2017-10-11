@@ -57,9 +57,9 @@ As a participant, I want to view a given habit and its details.
 ### US 01.04.01  
 As a participant, I want to edit the details of a habit of mine.
 
-**Use Case Name** Set days of the week
+**Use Case Name** Edit details of a habit
 * **Participating Actors:** Owner
-* **Goal:** Add specific days to a habit
+* **Goal:** Edit details of a specific habit
 * **Trigger:** Owner selects edit button on Habit.
 * **Precondition:** Owner knows the details of habits they wish to change. 
 * **Postcondition:** Details of the Habit are changed.
