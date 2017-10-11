@@ -15,11 +15,11 @@ As a participant, I want to add a new type of habit, giving it a brief title, re
  2 - Owner selects the Add Habit button.    
  3 - Owner enters title, reason and date to start fields.    
  4 - Owner selects the Save Habit button.    
- 5 - System verfies the fields are filled in.     
+ 5 - System verifies the fields are filled in.     
  6 - System adds the new habit to its list of existing habits.      
 * **Exceptions:**  
  5 - If some or all fields are not filled in, the system informs the user to complete the required fields.  
- 6 - If there is no server connection, a local copy is stored. WHen a server connection is restablished, the local copy is uploaded.    
+ 6 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.    
 
 ### US 01.02.01  
 As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
@@ -56,6 +56,24 @@ As a participant, I want to view a given habit and its details.
 
 ### US 01.04.01  
 As a participant, I want to edit the details of a habit of mine.
+
+**Use Case Name** Set days of the week
+* **Participating Actors:** Owner
+* **Goal:** Add specific days to a habit
+* **Trigger:** Owner selects edit button on Habit.
+* **Precondition:** Owner knows the details of habits they wish to change. 
+* **Postcondition:** Details of the Habit are changed.
+* **Basic Flow:**  
+1 - Owner navigates to the Habit list.      
+2 - Owner selects a specific habit.      
+3 - Owner selects edit button.    
+4 - Owner enters fields they wish to edit.    
+5 - System verifies the fields are filled in.    
+6 - System saves edited details to existing habit.    
+7 - System returns user to Habit list.    
+* **Exceptions:**   
+5 - If some or all fields are not filled in, the system informs the user to complete the required fields.  
+6 - If there is no server connection, a local copy is stored. WHen a server connection is restablished, the local copy is uploaded. 
 
 ### US 01.05.01  
 As a participant, I want to delete a habit of mine.
