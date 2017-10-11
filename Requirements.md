@@ -43,6 +43,17 @@ As a participant, I want a habit to have a plan for what days of the week it sho
 ### US 01.03.01  
 As a participant, I want to view a given habit and its details.
 
+**Use Case Name** View details of a Habit
+* **Participating Actors:** Owner
+* **Goal:** Display details of a specific Habit
+* **Trigger:** Owner selects a specific Habit from Habit List
+* **Precondition:** Owner knows which Habit they want to look at
+* **Postcondition:** Details of the Habit are shown
+* **Basic Flow:**  
+1 - Owner navigates to the Habit list.    
+2 - Owner selects a specific habit.    
+3 - System shows details of the habit.    
+
 ### US 01.04.01  
 As a participant, I want to edit the details of a habit of mine.
 
