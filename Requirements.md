@@ -95,6 +95,19 @@ As a participant, I want to delete a habit of mine.
 ### US 01.06.01  
 As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.
 
+**Use Case Name** Habit Title Restriction
+* **Participating Actors:** Owner
+* **Goal:** Restrict User from entering a habit title of max 20 characters and entering a reason of max 30 characters 
+* **Trigger:** Owner selects Add Habit button or Edit Habit button
+* **Precondition:** Owner knows title and reason of Habit   
+* **Postcondition:** Title and Reason character count is restricted    
+* **Basic Flow:**  
+ 1 - Owner navigates to the Habit list.    
+ 2 - Owner selects a Habit or Add Habit button.    
+ 3 - If an existing Habit is selected, User selects Edit button.    
+ 4 - User enters Habit name and reason.    
+ 5 - Name and Reason fields character count is restricted.    
+
 ### US 01.07.01  
 As a participant, I want to see what habits I need to do today.
 
