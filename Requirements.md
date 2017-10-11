@@ -38,7 +38,7 @@ As a participant, I want a habit to have a plan for what days of the week it sho
 5 - System saves specific days to habit.    
 6 - System returns user to Habit list.     
 * **Exceptions:**   
-5 - If there is no server connection, a local copy is stored. WHen a server connection is restablished, the local copy is uploaded. 
+5 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded. 
 
 ### US 01.03.01  
 As a participant, I want to view a given habit and its details.
@@ -73,17 +73,17 @@ As a participant, I want to edit the details of a habit of mine.
 7 - System returns user to Habit list.    
 * **Exceptions:**   
 5 - If some or all fields are not filled in, the system informs the user to complete the required fields.  
-6 - If there is no server connection, a local copy is stored. WHen a server connection is restablished, the local copy is uploaded. 
+6 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded. 
 
 ### US 01.05.01  
 As a participant, I want to delete a habit of mine.
 
 **Use Case Name** Delete a Habit
 * **Participating Actors:** Owner
-* **Goal:** Delete a specific Habit from the system.  
+* **Goal:** Delete a specific Habit from the system.
 * **Trigger:** Owner selects the Delete Habit button.
-* **Precondition:** Owner knows which Habit they wish to delete.    
-* **Postcondition:** The Habit is deleted from the System.    
+* **Precondition:** Owner knows which Habit they wish to delete.
+* **Postcondition:** The Habit is deleted from the System.
 * **Basic Flow:**  
  1 - Owner navigates to the Habit list.    
  2 - Owner selects the Habit they wish to delete.    
@@ -110,6 +110,16 @@ As a participant, I want a habit title to be no more than 20 characters and habi
 
 ### US 01.07.01  
 As a participant, I want to see what habits I need to do today.
+
+**Use Case Name** View Today's Habits
+* **Participating Actors:** Owner
+* **Goal:** List Habits that need to be done for the current day. 
+* **Trigger:** Owner selects Today Tab.
+* **Precondition:** There exists Habits for current day. 
+* **Postcondition:** Habits are shown.
+* **Basic Flow:**  
+ 1 - Owner navigates to the Today Tab.    
+ 2 - Habits are shown that need to be comepleted.   
 
 ### US 01.08.01  
 As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
