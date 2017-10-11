@@ -124,6 +124,17 @@ As a participant, I want to see what habits I need to do today.
 ### US 01.08.01  
 As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
 
+**Use Case Name** Representation of Habit Status
+* **Participating Actors:** Owner
+* **Goal:** View how close User is following Habit Plan.
+* **Trigger:** Owner selects a specific Habit.
+* **Precondition:** Owner knows which Habit they wish to view.
+* **Postcondition:** Percentage and visual representation is shown.
+* **Basic Flow:**  
+ 1 - Owner navigates a specific Habit.    
+ 2 - System shows statistical representation of plan.    
+ 3 - System changes the colour of the statistical representation according to percentage amount.    
+
 ## Habit Events
 
 ### US 02.01.01  
