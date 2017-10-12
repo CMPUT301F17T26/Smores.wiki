@@ -140,6 +140,29 @@ As a participant, I want for each habit type, a visual and statistical habit sta
 ### US 02.01.01  
 As a participant, I want to add a habit event to my habit history when I have done a habit as planned.
 
+**Use Case Name** Create new habit event    
+* **Participating Actors:** Owner    
+* **Goal:** Owner wants to add a new habit event to their habit history    
+* **Trigger:** Owner selects the add habit event button    
+* **Precondition:** Habit history is the currenlty active tab.     
+* **Postcondition:** New habit event saved on server.    
+* **Basic Flow:**  
+ 1 - Owner selects the add habit history event button    
+ 2 - System displays create habit event window.    
+ 3 - Owner enters habit event details     
+ 4 - Owner selects done button.     
+ 5 - System saves habit event locally and rerenders the habit event list.    
+ 6 - System posts new habit event to server.    
+* **Exceptions:**  
+ 3 - Owner can instead cancel the operation, the habit event should be discarded.    
+ 6 - If the server cannot be reached, synchronization should be postponed until connection restablished    
+* **Extensions:**
+ 3 - Owner can enter an optional comment.    
+ 3 - Owner can include an optional photograph.    
+* **Constraints:**
+ 3 - Comment must be shorter than 20 characters.    
+ 3 - Photograph must be less than 65536 bytes.    
+
 ### US 02.02.01  
 As a participant, I want a habit event to have an optional comment of no more than 20 characters.
 
