@@ -1,7 +1,9 @@
 # **_Requirements_**
 
 ## Habits  
-### US 01.01.01  
+
+### UC 01.01  
+#### US 01.01.01  
 As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
 
 **Use Case Name** Add a new habit
@@ -21,7 +23,8 @@ As a participant, I want to add a new type of habit, giving it a brief title, re
  5 - If some or all fields are not filled in, the system informs the user to complete the required fields.  
  6 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.    
 
-### US 01.02.01  
+### UC 01.02
+#### US 01.02.01  
 As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
 
 **Use Case Name** Set days of the week
@@ -40,7 +43,8 @@ As a participant, I want a habit to have a plan for what days of the week it sho
 * **Exceptions:**   
 5 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded. 
 
-### US 01.03.01  
+### UC 01.03
+#### US 01.03.01  
 As a participant, I want to view a given habit and its details.
 
 **Use Case Name** View details of a Habit
@@ -54,7 +58,8 @@ As a participant, I want to view a given habit and its details.
 2 - Owner selects a specific habit.    
 3 - System shows details of the habit.    
 
-### US 01.04.01  
+### UC 01.04
+#### US 01.04.01  
 As a participant, I want to edit the details of a habit of mine.
 
 **Use Case Name** Edit details of a habit
@@ -75,7 +80,8 @@ As a participant, I want to edit the details of a habit of mine.
 5 - If some or all fields are not filled in, the system informs the user to complete the required fields.  
 6 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded. 
 
-### US 01.05.01  
+### UC 01.05
+#### US 01.05.01  
 As a participant, I want to delete a habit of mine.
 
 **Use Case Name** Delete a Habit
@@ -92,7 +98,8 @@ As a participant, I want to delete a habit of mine.
 * **Exceptions:**  
  4 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.
 
-### US 01.06.01  
+### UC 01.06
+#### US 01.06.01  
 As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.
 
 **Use Case Name** Habit Title Restriction
@@ -104,11 +111,12 @@ As a participant, I want a habit title to be no more than 20 characters and habi
 * **Basic Flow:**  
  1 - Owner navigates to the Habit list.    
  2 - Owner selects a Habit or Add Habit button.    
- 3 - If an existing Habit is selected, User selects Edit button.    
- 4 - User enters Habit name and reason.    
+ 3 - If an existing Habit is selected, Owner selects Edit button.    
+ 4 - Owner enters Habit name and reason.    
  5 - Name and Reason fields character count is restricted.    
 
-### US 01.07.01  
+### UC 01.07
+#### US 01.07.01  
 As a participant, I want to see what habits I need to do today.
 
 **Use Case Name** View Today's Habits
@@ -121,7 +129,8 @@ As a participant, I want to see what habits I need to do today.
  1 - Owner navigates to the Today Tab.    
  2 - Habits are shown that need to be comepleted.   
 
-### US 01.08.01  
+### UC 01.08
+#### US 01.08.01  
 As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
 
 **Use Case Name** Representation of Habit Status
@@ -137,7 +146,8 @@ As a participant, I want for each habit type, a visual and statistical habit sta
 
 ## Habit Events
 
-### US 02.01.01, 02.02.01, 02.03.01, 02.07.01    
+### UC 02.01
+#### US 02.01.01, 02.02.01, 02.03.01, 02.07.01    
 As a participant, I want to add a habit event to my habit history when I have done a habit as planned.     
 As a participant, I want a habit event to have an optional comment of no more than 20 characters.    
 As a participant, I want a habit event to have an optional photograph to record what happened.    
@@ -169,7 +179,8 @@ As a system administrator, I want the storage for each photographic image to be 
 * **Include:**    
  Precondition - Select habit history tab.    
 
-### US 02.04.01  
+### UC 02.02
+#### US 02.04.01  
 As a participant, I want to view a given habit event and all its available details.
 
 **Use Case Name** View habit event details    
@@ -184,7 +195,8 @@ As a participant, I want to view a given habit event and all its available detai
 * **Include:**    
  Precondition -Select habit history tab.    
 
-### US 02.05.01, 02.06.01      
+### UC 02.03
+#### US 02.05.01, 02.06.01      
 As a participant, I want to edit the details of a habit event of mine.    
 As a participant, I want to delete a habit event of mine.      
 
@@ -216,8 +228,10 @@ As a participant, I want to delete a habit event of mine.
  Precondition -Select habit history tab.    
  2 - View habit event details.    
 
-## Profile    
-### US 03.01.01  
+## Profile
+
+### UC 03.01    
+#### US 03.01.01  
 As a participant, I want to be uniquely identifiable.
 
 **Use Case Name** Create unique identifier
@@ -239,7 +253,8 @@ As a participant, I want to be uniquely identifiable.
 
 ## Habit History    
 
-### US 04.01.01  
+### UC 04.01
+#### US 04.01.01  
 As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).
 
 **Use Case Name** Select habit history tab    
@@ -258,7 +273,8 @@ As a participant, I want to view as a list my habit history, sorted in reverse c
  2 - If the Owner's habit history is uninitialized, such as for a new user, a new instance should be created for them.    
  2 - If the server cannot be reached, local habit history should be retrived.    
 
-### US 04.02.01, 04.03.01  
+### UC 04.02
+#### US 04.02.01, 04.03.01  
 As a participant, I want to filter my habit history list to show only a particular type of habit.    
 As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.    
 
@@ -284,7 +300,9 @@ As a participant, I want to filter my habit history list to show only habit even
  Precondition - Select habit history tab    
 
 ## Habit Following and Sharing  
-### US 05.01.01  
+
+### UC 05.01
+#### US 05.01.01  
 As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
 
 **Use Case Name** Send a friend request.
@@ -304,7 +322,8 @@ As a participant, I want to ask another participant to follow the statuses of al
  4 - If no internet connection is possible, the system notifies that this feature is unavailable and to try again later.    
  4 - If no user exists with the given identifier, the system notifies the user, and prompts for a new identifier.    
 
-### US 05.02.01  
+### UC 05.02
+#### US 05.02.01  
 As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
 
 **Use Case Name** Accept a friend request.
@@ -321,7 +340,8 @@ As a participant, I want to grant another participant permission to follow the s
 * **Exceptions:**  
  3 - If Owner selects Cancel, the system removes the prompt and does not record anything.    
 
-### US 05.03.01  
+### UC 05.03
+#### US 05.03.01  
 As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
 
 **Use Case Name** View friends' events.
@@ -338,7 +358,9 @@ As a participant, I want to view as a list the habit statuses of the participant
  Pre - If Owner has no friends, system displays a suitable message (instead of an empty list).    
 
 ## Geolocation and Maps  
-### US 06.01.01  
+
+### UC 06.01
+#### US 06.01.01  
 As a participant, I want to optionally attach my current location to a habit event.
 
 **Use Case Name** Add a location to a habit event.    
@@ -349,13 +371,14 @@ As a participant, I want to optionally attach my current location to a habit eve
 * **Postcondition:** A new habit event with a location is added to the system.    
 * **Basic Flow:**  
  1 - Owner selects the save button on a new Habit Event they are creating.    
- 2 - System asks user if they would like to add their current location to the habit.    
- 3 - User selects Yes.    
+ 2 - System prompts owner if they would like to add their current location to the habit.    
+ 3 - Owner selects Yes.    
  4 - System adds the current location to the habit event.    
 * **Exceptions:**  
  4 - If the current location could not be established, system informs owner, and owner selects try again, or cancel.
 
-### US 06.02.01  
+### UC 06.02
+#### US 06.02.01  
 As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.
 
 **Use Case Name** View map of Habit Events    
@@ -368,7 +391,8 @@ As a participant, I want to see a map of the habit events (that have locations) 
  1 - Owner selects the View Map button.    
  2 - System displays map and marks locations of the owner's Habit Events.    
 
-### US 06.03.01  
+### UC 06.03
+#### US 06.03.01  
 As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
 
 **Use Case Name** Show locations of followed users.    
@@ -381,7 +405,8 @@ As a participant, I want to see a map of the recent habit events (that have loca
  1 - Owner selects View Friends checkbox.    
  2 - System displays indicators for locations of followed participants on the map page.    
 
-### US 06.04.01  
+### UC 06.04
+#### US 06.04.01  
 As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
 
 **Use Case Name** Highlight nearby Habit Events    
@@ -395,7 +420,9 @@ As a participant, I want to highlight habit events of mine or by participants I 
  2 - System displays only indicators for Habit Events within 5 km from the current location.    
 
 ## Offline Behavior  
-### US 07.01.01  
+
+### UC 07.01
+#### US 07.01.01  
 As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
 
 **Use Case Name** Update after being offline
