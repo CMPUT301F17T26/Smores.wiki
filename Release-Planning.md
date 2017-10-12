@@ -29,9 +29,9 @@ Deliverables
 **Project Part 5**   
 Deliverables  
 1. Address feedback from Project Part 4.
-2. Complete application that covers all the remaining requirements.
-    a. Complete Maps user stories.
-    b. Complete Habit Following and Sharing user stores. 
+2. Complete application that covers all the remaining requirements.  
+    a. Complete Maps user stories.  
+    b. Complete Habit Following and Sharing user stores.   
 3. Document all the source code in Javadoc fashion
 4. Refine and update unit tests for model classes.
 5. Refine and update use cases and user stories.
