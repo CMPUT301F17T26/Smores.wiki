@@ -153,13 +153,13 @@ As a participant, I want to add a habit event to my habit history when I have do
  4 - Owner selects done button.     
  5 - System saves habit event locally and rerenders the habit event list.    
  6 - System posts new habit event to server.    
-* **Exceptions:**  
+* **Exceptions:**    
  3 - Owner can instead cancel the operation, the habit event should be discarded.    
  6 - If the server cannot be reached, synchronization should be postponed until connection restablished    
-* **Extensions:**
+* **Extensions:**    
  3 - Owner can enter an optional comment.    
  3 - Owner can include an optional photograph.    
-* **Constraints:**
+* **Constraints:**    
  3 - Comment must be shorter than 20 characters.    
  3 - Photograph must be less than 65536 bytes.    
 
