@@ -15,10 +15,10 @@ Deliverables
 **Project Part 4**       
 Deliverables    
 1. Address feedback from Project Part 3.    
-2. Develop prototype of application that covers about half the requirements.   
-    a. Complete Profile and Habits user stories
-    b. Complete Habit events user stories - including offline behavior
-    c. View my habit events on a map - including filtering
+2. Develop prototype of application that covers about half the requirements.     
+    a. Complete Profile and Habits user stories  
+    b. Complete Habit events user stories - including offline behavior   
+    c. View my habit events on a map - including filtering   
 3. Javadoc for model classes (public methods)
 4. Complete JUNit test cases for Model classes
 5. Intent test cases for the supported requirements
