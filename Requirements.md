@@ -146,9 +146,6 @@ As a participant, I want a habit event to have an optional comment of no more th
 ### US 02.03.01  
 As a participant, I want a habit event to have an optional photograph to record what happened.
 
-### US 02.06.01  
-As a participant, I want to delete a habit event of mine.  
-
 **Use Case Name** Add new habit event    
 * **Participating Actors:** Owner    
 * **Goal:** Owner wants to add a new habit event to their habit history    
