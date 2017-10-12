@@ -26,7 +26,7 @@ Deliverables
 7. Update Release Planning for Part 5.
 8. Get ahead of the game for Part 5.
 
-**Project Part 5**
+**Project Part 5**   
 Deliverables  
 1. Address feedback from Project Part 4.
 2. Complete application that covers all the remaining requirements.
