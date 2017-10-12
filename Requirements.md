@@ -137,17 +137,11 @@ As a participant, I want for each habit type, a visual and statistical habit sta
 
 ## Habit Events
 
-### US 02.01.01  
-As a participant, I want to add a habit event to my habit history when I have done a habit as planned. 
-
-### US 02.02.01  
-As a participant, I want a habit event to have an optional comment of no more than 20 characters.
-
-### US 02.03.01  
-As a participant, I want a habit event to have an optional photograph to record what happened.
-
-### US 02.06.01  
-As a participant, I want to delete a habit event of mine.  
+### US 02.01.01  US 02.02.01  US 02.03.01  US 02.07.01    
+As a participant, I want to add a habit event to my habit history when I have done a habit as planned.     
+As a participant, I want a habit event to have an optional comment of no more than 20 characters.    
+As a participant, I want a habit event to have an optional photograph to record what happened.    
+As a system administrator, I want the storage for each photographic image to be under 65536 bytes.    
 
 **Use Case Name** Add new habit event    
 * **Participating Actors:** Owner    
@@ -190,11 +184,9 @@ As a participant, I want to view a given habit event and all its available detai
 * **Include:**    
  Precondition -Select habit history tab.    
 
-### US 02.05.01  
-As a participant, I want to edit the details of a habit event of mine.
-
-### US 02.06.01  
-As a participant, I want to delete a habit event of mine.  
+### US 02.05.01  US 02.06.01      
+As a participant, I want to edit the details of a habit event of mine.    
+As a participant, I want to delete a habit event of mine.      
 
 **Use Case Name** Edit habit event    
 * **Participating Actors:** Owner    
@@ -266,11 +258,9 @@ As a participant, I want to view as a list my habit history, sorted in reverse c
  2 - If the Owner's habit history is uninitialized, such as for a new user, a new instance should be created for them.    
  2 - If the server cannot be reached, local habit history should be retrived.    
 
-### US 04.02.01  
-As a participant, I want to filter my habit history list to show only a particular type of habit.
-
-### US 04.03.01  
-As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
+### US 04.02.01  US 04.03.01  
+As a participant, I want to filter my habit history list to show only a particular type of habit.    
+As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.    
 
 **Use Case Name** Filter habit history    
 * **Participating Actors:** Owner    
