@@ -1,10 +1,10 @@
 Term | Definition
 ---- | ----------
 **Habit** | 
-Habit Event |
+Habit  Event |
 Today |
-Habit History |
+Habit  History |
 Social |
 Requests |
 Friend |
-Map Marker |
+Map  Marker |
