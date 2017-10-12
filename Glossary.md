@@ -1,7 +1,7 @@
 Term | Definition
 ---- | ----------
 `Habit` | 
-`Habit Event` |
+**Habit Event** |
 `Today` |
 `Habit History` |
 `Social` |
