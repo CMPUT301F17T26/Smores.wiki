@@ -146,6 +146,9 @@ As a participant, I want a habit event to have an optional comment of no more th
 ### US 02.03.01  
 As a participant, I want a habit event to have an optional photograph to record what happened.
 
+### US 02.06.01  
+As a participant, I want to delete a habit event of mine.  
+
 **Use Case Name** Add new habit event    
 * **Participating Actors:** Owner    
 * **Goal:** Owner wants to add a new habit event to their habit history    
@@ -190,6 +193,9 @@ As a participant, I want to view a given habit event and all its available detai
 ### US 02.05.01  
 As a participant, I want to edit the details of a habit event of mine.
 
+### US 02.06.01  
+As a participant, I want to delete a habit event of mine.  
+
 **Use Case Name** Edit habit event    
 * **Participating Actors:** Owner    
 * **Goal:** Owner wants to add a comment to a habit history event.    
@@ -217,12 +223,6 @@ As a participant, I want to edit the details of a habit event of mine.
 * **Include:**    
  Precondition -Select habit history tab.    
  2 - View habit event details.    
-
-### US 02.06.01  
-As a participant, I want to delete a habit event of mine.  
-
-### US 02.07.01    
-As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
 
 ## Profile    
 ### US 03.01.01  
