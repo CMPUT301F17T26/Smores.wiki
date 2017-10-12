@@ -8,7 +8,15 @@ Term | Definition
 **Requests** | A list of friend requests from other people
 **Friend** | A friend can view your habit status.
 **Map Marker** | Shows location of Habit event on the map.  
+**User** | Anyone that uses the application; consists of owners and their friends.
+**Owner** | Primary application user. Used to differentiate users from their friends.
+**Participant** | Synonym for user.
+**System Administrator** | Person in charge of managing the server where the appication's data is stored.
 
+### External Resources Used
+1. Microsoft Word, Adobe Photoshop and Android Studio used for creating mockup screenshots
+
+### License
 MIT License  
 
 Copyright (c) 2017 CMPUT301F17T26  
