@@ -138,30 +138,7 @@ As a participant, I want for each habit type, a visual and statistical habit sta
 ## Habit Events
 
 ### US 02.01.01  
-As a participant, I want to add a habit event to my habit history when I have done a habit as planned.
-
-**Use Case Name** Create new habit event    
-* **Participating Actors:** Owner    
-* **Goal:** Owner wants to add a new habit event to their habit history    
-* **Trigger:** Owner selects the add habit event button    
-* **Precondition:** Habit history is the currenlty active tab.     
-* **Postcondition:** New habit event saved on server.    
-* **Basic Flow:**  
- 1 - Owner selects the add habit history event button    
- 2 - System displays create habit event window.    
- 3 - Owner enters habit event details     
- 4 - Owner selects done button.     
- 5 - System saves habit event locally and rerenders the habit event list.    
- 6 - System posts new habit event to server.    
-* **Exceptions:**    
- 3 - Owner can instead cancel the operation, the habit event should be discarded.    
- 6 - If the server cannot be reached, synchronization should be postponed until connection restablished    
-* **Extensions:**    
- 3 - Owner can enter an optional comment.    
- 3 - Owner can include an optional photograph.    
-* **Constraints:**    
- 3 - Comment must be shorter than 20 characters.    
- 3 - Photograph must be less than 65536 bytes.    
+As a participant, I want to add a habit event to my habit history when I have done a habit as planned. 
 
 ### US 02.02.01  
 As a participant, I want a habit event to have an optional comment of no more than 20 characters.
@@ -169,14 +146,80 @@ As a participant, I want a habit event to have an optional comment of no more th
 ### US 02.03.01  
 As a participant, I want a habit event to have an optional photograph to record what happened.
 
+**Use Case Name** Add new habit event    
+* **Participating Actors:** Owner    
+* **Goal:** Owner wants to add a new habit event to their habit history    
+* **Trigger:** Owner selects the add habit event button    
+* **Precondition:** Habit history tab is selected.     
+* **Postcondition:** New habit event saved on server.    
+* **Basic Flow:**  
+ 1 - Owner selects the add habit event button    
+ 2 - System displays create habit event prompt.    
+ 3 - Owner enters habit event details.     
+ 4 - Owner selects done button.     
+ 5 - System saves habit event locally.    
+ 6 - System rerenders the habit event list.    
+ 7 - System posts new habit event to server.    
+* **Exceptions:**    
+ 4 - Owner can instead cancel the operation, the habit event should be discarded.    
+ 7 - If the server cannot be reached, synchronization should be postponed until connection restablished.    
+* **Extensions:**    
+ 3 - Owner can enter an optional comment.    
+ 3 - Owner can include an optional photograph.    
+* **Constraints:**    
+ 3 - Comment must be shorter than 20 characters.    
+ 3 - Photograph must be less than 65536 bytes. 
+* **Include:**    
+ Precondition - Select habit history tab.    
+
 ### US 02.04.01  
 As a participant, I want to view a given habit event and all its available details.
+
+**Use Case Name** View habit event details    
+* **Participating Actors:** Owner    
+* **Goal:** Owner wants to view all information about a habit event.     
+* **Trigger:** Owner selects a habit event.     
+* **Precondition:** Habit event exists and habit history tab is selected.    
+* **Postcondition:** Habit event information is displayed.    
+* **Basic Flow:**  
+ 1 - Owner selects a habit event.    
+ 2 - System displays habit event details.    
+* **Include:**    
+ Precondition -Select habit history tab.    
 
 ### US 02.05.01  
 As a participant, I want to edit the details of a habit event of mine.
 
+**Use Case Name** Edit habit event    
+* **Participating Actors:** Owner    
+* **Goal:** Owner wants to add a comment to a habit history event.    
+* **Trigger:** Owner selects a habit event.    
+* **Precondition:** Habit event exists and habit history tab is selected.    
+* **Postcondition:** Modified habit event saved on server.    
+* **Basic Flow:**  
+ 1 - Owner selects a habit event.    
+ 2 - System displays habit event details.    
+ 3 - Owner modifies the habit event.    
+ 4 - Owner selects done button.    
+ 5 - System hides the habit event details.    
+ 6 - System saves changes locally.    
+ 7 - System posts habit event cahnges to server.    
+* **Exceptions:**    
+ 4 - Owner can instead cancel the modifications, changes to the habit event should be discarded.    
+ 7 - If the server cannot be reached, synchronization should be postponed until connection restablished.    
+* **Extensions:**    
+ 3 - Owner can enter an optional comment.    
+ 3 - Owner can include an optional photograph.     
+ 3 - Owner can select the delete button to delete the habit event, a prompt should be shown to confirm the delete.    
+* **Constraints:**    
+ 3 - Comment must be shorter than 20 characters.    
+ 3 - Photograph must be less than 65536 bytes.     
+* **Include:**    
+ Precondition -Select habit history tab.    
+ 2 - View habit event details.    
+
 ### US 02.06.01  
-As a participant, I want to delete a habit event of mine.
+As a participant, I want to delete a habit event of mine.  
 
 ### US 02.07.01    
 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
@@ -207,11 +250,48 @@ As a participant, I want to be uniquely identifiable.
 ### US 04.01.01  
 As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).
 
+**Use Case Name** Select habit history tab    
+* **Participating Actors:** Owner    
+* **Goal:** Owner wants to view their habit history    
+* **Trigger:** Owner selects the Habit History tab.    
+* **Precondition:** The Habit History tab selector is visible.    
+* **Postcondition:** Habit history displayed in a list.    
+* **Basic Flow:**  
+ 1 - Owner selects to the habit history tab.    
+ 2 - System retrieves Owner's habit history data.    
+ 3 - System formats the data into a list.    
+ 4 - System sorts the list in reverse chronological order.    
+ 5 - System renders the list on the screen.   
+* **Exceptions:**  
+ 2 - If the Owner's habit history is uninitialized, such as for a new user, a new instance should be created for them.    
+ 2 - If the server cannot be reached, local habit history should be retrived.    
+
 ### US 04.02.01  
 As a participant, I want to filter my habit history list to show only a particular type of habit.
 
 ### US 04.03.01  
 As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
+
+**Use Case Name** Filter habit history    
+* **Participating Actors:** Owner    
+* **Goal:** Owner wants to filter the habit history list.    
+* **Trigger:** Owner selects filter button.    
+* **Precondition:** Habit history tab is selected.    
+* **Postcondition:** Filtered habit history list displayed.    
+* **Basic Flow:**  
+ 1 - Owner selects the filter button.    
+ 2 - Owner enters filters.    
+ 3 - Owner presses done.    
+ 4 - System retrieves the filtered list.    
+ 5 - System displays the list on the screen.    
+* **Exceptions:**  
+ 4 - If the Owner's habit history is uninitialized, such as for a new user, a new instance should be created for them.    
+ 4 - If the server cannot be reached, local habit history should be retrived and filtered.    
+* **Extensions:**    
+ 2 - Owner can filter by habit event type    
+ 2 - Owner can filter by comment text.         
+* **Includes:**  
+ Precondition - Select habit history tab    
 
 ## Habit Following and Sharing  
 ### US 05.01.01  
