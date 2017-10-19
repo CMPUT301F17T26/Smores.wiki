@@ -3,8 +3,7 @@
 ## Habits  
 
 ### UC 01.01  
-#### US 01.01.01  
-As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
+#### US 01.01.01 
 
 **Use Case Name** Add a new habit
 * **Participating Actors:** Owner
@@ -25,7 +24,6 @@ As a participant, I want to add a new type of habit, giving it a brief title, re
 
 ### UC 01.02
 #### US 01.02.01  
-As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
 
 **Use Case Name** Set days of the week
 * **Participating Actors:** Owner
@@ -45,7 +43,6 @@ As a participant, I want a habit to have a plan for what days of the week it sho
 
 ### UC 01.03
 #### US 01.03.01  
-As a participant, I want to view a given habit and its details.
 
 **Use Case Name** View details of a Habit
 * **Participating Actors:** Owner
@@ -60,7 +57,6 @@ As a participant, I want to view a given habit and its details.
 
 ### UC 01.04
 #### US 01.04.01  
-As a participant, I want to edit the details of a habit of mine.
 
 **Use Case Name** Edit details of a habit
 * **Participating Actors:** Owner
@@ -82,7 +78,6 @@ As a participant, I want to edit the details of a habit of mine.
 
 ### UC 01.05
 #### US 01.05.01  
-As a participant, I want to delete a habit of mine.
 
 **Use Case Name** Delete a Habit
 * **Participating Actors:** Owner
@@ -100,7 +95,6 @@ As a participant, I want to delete a habit of mine.
 
 ### UC 01.06
 #### US 01.06.01  
-As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.
 
 **Use Case Name** Habit Title Restriction
 * **Participating Actors:** Owner
@@ -117,7 +111,6 @@ As a participant, I want a habit title to be no more than 20 characters and habi
 
 ### UC 01.07
 #### US 01.07.01  
-As a participant, I want to see what habits I need to do today.
 
 **Use Case Name** View Today's Habits
 * **Participating Actors:** Owner
@@ -131,7 +124,6 @@ As a participant, I want to see what habits I need to do today.
 
 ### UC 01.08
 #### US 01.08.01  
-As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
 
 **Use Case Name** Representation of Habit Status
 * **Participating Actors:** Owner
@@ -147,11 +139,7 @@ As a participant, I want for each habit type, a visual and statistical habit sta
 ## Habit Events
 
 ### UC 02.01
-#### US 02.01.01, 02.02.01, 02.03.01, 02.07.01    
-As a participant, I want to add a habit event to my habit history when I have done a habit as planned.     
-As a participant, I want a habit event to have an optional comment of no more than 20 characters.    
-As a participant, I want a habit event to have an optional photograph to record what happened.    
-As a system administrator, I want the storage for each photographic image to be under 65536 bytes.    
+#### US 02.01.01, 02.02.01, 02.03.01, 02.07.01        
 
 **Use Case Name** Add new habit event    
 * **Participating Actors:** Owner    
@@ -181,7 +169,6 @@ As a system administrator, I want the storage for each photographic image to be 
 
 ### UC 02.02
 #### US 02.04.01  
-As a participant, I want to view a given habit event and all its available details.
 
 **Use Case Name** View habit event details    
 * **Participating Actors:** Owner    
@@ -197,8 +184,6 @@ As a participant, I want to view a given habit event and all its available detai
 
 ### UC 02.03
 #### US 02.05.01, 02.06.01      
-As a participant, I want to edit the details of a habit event of mine.    
-As a participant, I want to delete a habit event of mine.      
 
 **Use Case Name** Edit habit event    
 * **Participating Actors:** Owner    
@@ -232,7 +217,6 @@ As a participant, I want to delete a habit event of mine.
 
 ### UC 03.01    
 #### US 03.01.01  
-As a participant, I want to be uniquely identifiable.
 
 **Use Case Name** Create unique identifier
 * **Participating Actors:** Owner  
@@ -255,7 +239,6 @@ As a participant, I want to be uniquely identifiable.
 
 ### UC 04.01
 #### US 04.01.01  
-As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).
 
 **Use Case Name** Select habit history tab    
 * **Participating Actors:** Owner    
@@ -274,9 +257,7 @@ As a participant, I want to view as a list my habit history, sorted in reverse c
  2 - If the server cannot be reached, local habit history should be retrived.    
 
 ### UC 04.02
-#### US 04.02.01, 04.03.01  
-As a participant, I want to filter my habit history list to show only a particular type of habit.    
-As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.    
+#### US 04.02.01, 04.03.01      
 
 **Use Case Name** Filter habit history    
 * **Participating Actors:** Owner    
@@ -303,7 +284,6 @@ As a participant, I want to filter my habit history list to show only habit even
 
 ### UC 05.01
 #### US 05.01.01  
-As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
 
 **Use Case Name** Send a friend request.
 * **Participating Actors:** Owner, Friend
@@ -324,7 +304,6 @@ As a participant, I want to ask another participant to follow the statuses of al
 
 ### UC 05.02
 #### US 05.02.01  
-As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
 
 **Use Case Name** Accept a friend request.
 * **Participating Actors:** Owner, Friend
@@ -342,7 +321,6 @@ As a participant, I want to grant another participant permission to follow the s
 
 ### UC 05.03
 #### US 05.03.01  
-As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
 
 **Use Case Name** View friends' events.
 * **Participating Actors:** Owner
@@ -361,7 +339,6 @@ As a participant, I want to view as a list the habit statuses of the participant
 
 ### UC 06.01
 #### US 06.01.01  
-As a participant, I want to optionally attach my current location to a habit event.
 
 **Use Case Name** Add a location to a habit event.    
 * **Participating Actors:** Owner    
@@ -379,7 +356,6 @@ As a participant, I want to optionally attach my current location to a habit eve
 
 ### UC 06.02
 #### US 06.02.01  
-As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.
 
 **Use Case Name** View map of Habit Events    
 * **Participating Actors:** Owner    
@@ -393,7 +369,6 @@ As a participant, I want to see a map of the habit events (that have locations) 
 
 ### UC 06.03
 #### US 06.03.01  
-As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
 
 **Use Case Name** Show locations of followed users.    
 * **Participating Actors:** Owner    
@@ -407,7 +382,6 @@ As a participant, I want to see a map of the recent habit events (that have loca
 
 ### UC 06.04
 #### US 06.04.01  
-As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
 
 **Use Case Name** Highlight nearby Habit Events    
 * **Participating Actors:** Owner    
@@ -423,7 +397,6 @@ As a participant, I want to highlight habit events of mine or by participants I 
 
 ### UC 07.01
 #### US 07.01.01  
-As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
 
 **Use Case Name** Update after being offline
 * **Participating Actors:** Owner
