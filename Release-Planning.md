@@ -26,6 +26,25 @@ Deliverables
 7. Update Release Planning for Part 5.
 8. Get ahead of the game for Part 5.
 
+## Use Cases supported
+* UC 01.01 - Add a new habit
+* UC 01.02 - Set days of the week
+* UC 01.03 - View details of a habit
+* UC 01.04 - Edit details of a habit
+* UC 01.05 - Delete a habit
+* UC 01.06 - View Today's Habits
+* UC 01.07 - Representation of Habit Status
+
+* UC 02.01 - Add a new habit event
+* UC 02.02 - View habit event details
+* UC 02.03 - Edit habit event
+
+* UC 03.01 - Create unique identifier
+
+* UC 04.01 - Select habit history tab
+
+
+
 **Project Part 5**   
 Deliverables  
 1. Address feedback from Project Part 4.
@@ -38,5 +57,19 @@ Deliverables
 6. Refine and update UML Diagram(s)
 7. Provide a Re-use statement
 8. Create a video for promoting 
+
+## Use Cases supported
+* UC 04.02 - Filter habit history
+
+* UC 05.01 - Send a friend request
+* UC 05.02 - Accept a friend request
+* UC 05.03 - View friends' events
+
+* UC 06.01 - Add a location to a habit event
+* UC 06.02 - View map of Habit events
+* UC 06.03 - Show locations of followed users
+
+* UC 06.04 - Highlght nearby Habit events
+* UC 07.01 - Offline Behavior
 
 
