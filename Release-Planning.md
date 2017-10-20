@@ -26,7 +26,7 @@ Deliverables
 7. Update Release Planning for Part 5.
 8. Get ahead of the game for Part 5.
 
-## Use Cases supported
+### Use Cases supported
 * UC 01.01 - Add a new habit
 * UC 01.02 - Set days of the week
 * UC 01.03 - View details of a habit
@@ -58,7 +58,7 @@ Deliverables
 7. Provide a Re-use statement
 8. Create a video for promoting 
 
-## Use Cases supported
+### Use Cases supported
 * UC 04.02 - Filter habit history
 
 * UC 05.01 - Send a friend request
