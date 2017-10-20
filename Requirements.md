@@ -56,7 +56,7 @@
 3 - System shows details of the habit.    
 
 ### UC 01.04
-#### US 01.04.01  
+#### US 01.04.01, 01.06.01  
 
 **Use Case Name** Edit details of a habit
 * **Participating Actors:** Owner
@@ -75,6 +75,9 @@
 * **Exceptions:**   
 5 - If some or all fields are not filled in, the system informs the user to complete the required fields.  
 6 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded. 
+* **Constraints**  
+4 - Habit title must be shorter than 21 characters.  
+4 - Habit reason must be shorter than 31 characters.  
 
 ### UC 01.05
 #### US 01.05.01  
@@ -91,25 +94,9 @@
  3 - Owner selects the Delete Habit button.    
  4 - System deletes habit from Habit List.    
 * **Exceptions:**  
- 4 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.
+ 4 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.   
 
 ### UC 01.06
-#### US 01.06.01  
-
-**Use Case Name** Habit Title Restriction
-* **Participating Actors:** Owner
-* **Goal:** Restrict User from entering a habit title of max 20 characters and entering a reason of max 30 characters 
-* **Trigger:** Owner selects Add Habit button or Edit Habit button
-* **Precondition:** Owner knows title and reason of Habit   
-* **Postcondition:** Title and Reason character count is restricted    
-* **Basic Flow:**  
- 1 - Owner navigates to the Habit list.    
- 2 - Owner selects a Habit or Add Habit button.    
- 3 - If an existing Habit is selected, Owner selects Edit button.    
- 4 - Owner enters Habit name and reason.    
- 5 - Name and Reason fields character count is restricted.    
-
-### UC 01.07
 #### US 01.07.01  
 
 **Use Case Name** View Today's Habits
@@ -122,7 +109,7 @@
  1 - Owner navigates to the Today Tab.    
  2 - Habits are shown that need to be comepleted.   
 
-### UC 01.08
+### UC 01.07
 #### US 01.08.01  
 
 **Use Case Name** Representation of Habit Status
@@ -183,7 +170,7 @@
  Precondition -Select habit history tab.    
 
 ### UC 02.03
-#### US 02.05.01, 02.06.01      
+#### US 02.05.01, 02.06.01, 06.01.01      
 
 **Use Case Name** Edit habit event    
 * **Participating Actors:** Owner    
@@ -205,12 +192,13 @@
 * **Extensions:**    
  3 - Owner can enter an optional comment.    
  3 - Owner can include an optional photograph.     
- 3 - Owner can select the delete button to delete the habit event, a prompt should be shown to confirm the delete.    
+ 3 - Owner can select the delete button to delete the habit event, a prompt should be shown to confirm the delete.  
+ 3 - Owner has the option to attach their current location to the event.    
 * **Constraints:**    
- 3 - Comment must be shorter than 20 characters.    
+ 3 - Comment must be shorter than 21 characters.    
  3 - Photograph must be less than 65536 bytes.     
 * **Include:**    
- Precondition -Select habit history tab.    
+ Precondition - Select habit history tab.    
  2 - View habit event details.    
 
 ## Profile
