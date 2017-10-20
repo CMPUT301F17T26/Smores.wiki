@@ -79,4 +79,4 @@ Week Ending Nov. 3 | Project Part 4 Due (Monday Nov. 13) | Week Ending Nov. 17 |
 ------------------ | ----------------------------------- | ------------------- | ------------------- | ------------------ | ---------------------------
 **Unique Identifier**  | **Select habit history tab**        | **Filter habit history**         | **Capture habit event location and show it** | **View friends events** | **Validation/Floater**
 **Add/Edit/Delete new habit** | **Add/Edit/Delete new habit event** | **Send & Accept friend request** |                                              | **Wow factor** 
-                              | **Represenation of Habit status**   | **Highlight nearby events**      | **Offline Behavior** 
+**-** | **Represenation of Habit status**   | **Highlight nearby events**      | **Offline Behavior** 
