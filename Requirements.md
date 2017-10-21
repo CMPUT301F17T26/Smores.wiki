@@ -3,7 +3,7 @@
 ## Habits  
 
 ### UC 01.01  
-#### US 01.01.01 
+#### US 01.01.01
 
 **Use Case Name** Add a new habit
 * **Participating Actors:** Owner
@@ -12,10 +12,10 @@
 * **Precondition:** Owner knows the title, reason and date to start.   
 * **Postcondition:** A new habit is added to the system.
 * **Basic Flow:**  
- 1 - Owner navigates to the Habit list.    
+ 1 - Owner navigates to the list of Habits.    
  2 - Owner selects the Add Habit option.    
  3 - Owner enters title, reason and date to start fields.    
- 4 - Owner selects the Save Habit button.    
+ 4 - Owner selects the Save Habit option.    
  5 - System verifies the fields are filled in.     
  6 - System adds the new habit to its list of existing habits.      
 * **Exceptions:**  
@@ -28,18 +28,18 @@
 **Use Case Name** Set days of the week
 * **Participating Actors:** Owner
 * **Goal:** Add specific days to a habit
-* **Trigger:** Owner selects edit button on Habit.
-* **Precondition:** Owner knows the days of habit 
+* **Trigger:** Owner selects edit option on Habit.
+* **Precondition:** Owner knows the days of habit
 * **Postcondition:** A new plan is added to the specific days of the week
 * **Basic Flow:**  
-1 - Owner navigates to the Habit list.      
+1 - Owner navigates to the list of Habits.      
 2 - Owner selects a specific habit.      
-3 - Owner selects edit button.    
+3 - Owner selects edit option.    
 4 - Owner selects days of the week.    
 5 - System saves specific days to habit.    
-6 - System returns user to Habit list.     
+6 - System returns user to list of Habits.     
 * **Exceptions:**   
-5 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded. 
+5 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.
 
 ### UC 01.03
 #### US 01.03.01  
@@ -47,11 +47,11 @@
 **Use Case Name** View details of a Habit
 * **Participating Actors:** Owner
 * **Goal:** Display details of a specific Habit
-* **Trigger:** Owner selects a specific Habit from Habit List
+* **Trigger:** Owner selects a specific Habit from list of Habits
 * **Precondition:** Owner knows which Habit they want to look at
 * **Postcondition:** Details of the Habit are shown
 * **Basic Flow:**  
-1 - Owner navigates to the Habit list.    
+1 - Owner navigates to the list of Habits.    
 2 - Owner selects a specific habit.    
 3 - System shows details of the habit.    
 
@@ -61,20 +61,20 @@
 **Use Case Name** Edit details of a habit
 * **Participating Actors:** Owner
 * **Goal:** Edit details of a specific habit
-* **Trigger:** Owner selects edit button on Habit.
-* **Precondition:** Owner knows the details of habits they wish to change. 
+* **Trigger:** Owner selects edit option on Habit.
+* **Precondition:** Owner knows the details of habits they wish to change.
 * **Postcondition:** Details of the Habit are changed.
 * **Basic Flow:**  
-1 - Owner navigates to the Habit list.      
+1 - Owner navigates to the list of Habits.      
 2 - Owner selects a specific habit.      
-3 - Owner selects edit button.    
+3 - Owner selects edit option.    
 4 - Owner enters fields they wish to edit.    
 5 - System verifies the fields are filled in.    
 6 - System saves edited details to existing habit.    
-7 - System returns user to Habit list.    
+7 - System returns user to list of Habits.    
 * **Exceptions:**   
 5 - If some or all fields are not filled in, the system informs the user to complete the required fields.  
-6 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded. 
+6 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.
 * **Constraints**  
 4 - Habit title must be shorter than 21 characters.  
 4 - Habit reason must be shorter than 31 characters.  
@@ -85,14 +85,14 @@
 **Use Case Name** Delete a Habit
 * **Participating Actors:** Owner
 * **Goal:** Delete a specific Habit from the system.
-* **Trigger:** Owner selects the Delete Habit button.
+* **Trigger:** Owner selects the Delete Habit option.
 * **Precondition:** Owner knows which Habit they wish to delete.
 * **Postcondition:** The Habit is deleted from the System.
 * **Basic Flow:**  
- 1 - Owner navigates to the Habit list.    
+ 1 - Owner navigates to the list of Habits.    
  2 - Owner selects the Habit they wish to delete.    
- 3 - Owner selects the Delete Habit button.    
- 4 - System deletes habit from Habit List.    
+ 3 - Owner selects the Delete Habit option.    
+ 4 - System deletes habit from list of Habits.    
 * **Exceptions:**  
  4 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.   
 
@@ -101,9 +101,9 @@
 
 **Use Case Name** View Today's Habits
 * **Participating Actors:** Owner
-* **Goal:** List Habits that need to be done for the current day. 
+* **Goal:** List Habits that need to be done for the current day.
 * **Trigger:** Owner selects Today Tab.
-* **Precondition:** There exists Habits for current day. 
+* **Precondition:** There exists Habits for current day.
 * **Postcondition:** Habits are shown.
 * **Basic Flow:**  
  1 - Owner navigates to the Today Tab.    
@@ -131,16 +131,16 @@
 **Use Case Name** Add new habit event    
 * **Participating Actors:** Owner    
 * **Goal:** Owner wants to add a new habit event to their habit history    
-* **Trigger:** Owner selects the add habit event button    
+* **Trigger:** Owner selects the add habit event option    
 * **Precondition:** Habit history tab is selected.     
 * **Postcondition:** New habit event saved on server.    
 * **Basic Flow:**  
- 1 - Owner selects the add habit event button    
+ 1 - Owner selects the add habit event option    
  2 - System displays create habit event prompt.    
  3 - Owner enters habit event details.     
- 4 - Owner selects done button.     
+ 4 - Owner selects done option.     
  5 - System saves habit event locally.    
- 6 - System rerenders the habit event list.    
+ 6 - System rerenders the list of Habit Events.    
  7 - System posts new habit event to server.    
 * **Exceptions:**    
  4 - Owner can instead cancel the operation, the habit event should be discarded.    
@@ -150,7 +150,7 @@
  3 - Owner can include an optional photograph.    
 * **Constraints:**    
  3 - Comment must be shorter than 20 characters.    
- 3 - Photograph must be less than 65536 bytes. 
+ 3 - Photograph must be less than 65536 bytes.
 * **Include:**    
  Precondition - Select habit history tab.    
 
@@ -182,7 +182,7 @@
  1 - Owner selects a habit event.    
  2 - System displays habit event details.    
  3 - Owner modifies the habit event.    
- 4 - Owner selects done button.    
+ 4 - Owner selects done option.    
  5 - System hides the habit event details.    
  6 - System saves changes locally.    
  7 - System posts habit event cahnges to server.    
@@ -192,7 +192,7 @@
 * **Extensions:**    
  3 - Owner can enter an optional comment.    
  3 - Owner can include an optional photograph.     
- 3 - Owner can select the delete button to delete the habit event, a prompt should be shown to confirm the delete.  
+ 3 - Owner can select the delete option to delete the habit event, a prompt should be shown to confirm the delete.  
  3 - Owner has the option to attach their current location to the event.    
 * **Constraints:**    
  3 - Comment must be shorter than 21 characters.    
@@ -250,11 +250,11 @@
 **Use Case Name** Filter habit history    
 * **Participating Actors:** Owner    
 * **Goal:** Owner wants to filter the habit history list.    
-* **Trigger:** Owner selects filter button.    
+* **Trigger:** Owner selects filter option.    
 * **Precondition:** Habit history tab is selected.    
 * **Postcondition:** Filtered habit history list displayed.    
 * **Basic Flow:**  
- 1 - Owner selects the filter button.    
+ 1 - Owner selects the filter option.    
  2 - Owner enters filters.    
  3 - Owner presses done.    
  4 - System retrieves the filtered list.    
@@ -276,12 +276,12 @@
 **Use Case Name** Send a friend request.
 * **Participating Actors:** Owner, Friend
 * **Goal:** Request a friendship of another user.  
-* **Trigger:** Owner selects the Add Friend button.    
+* **Trigger:** Owner selects the Add Friend option.    
 * **Precondition:** Owner knows the identifier of the friend.    
 * **Postcondition:** The friend has received the request.
 * **Basic Flow:**  
  1 - Owner navigates to the Social tab.    
- 2 - Owner selects the Add Friend button.    
+ 2 - Owner selects the Add Friend option.    
  3 - Owner enters the friend's identifier.    
  4 - System verifies that the identifier is an existing user.    
  5 - System sends a friend request to the friend.     
@@ -332,10 +332,10 @@
 * **Participating Actors:** Owner    
 * **Goal:** Add a location to a habit event.    
 * **Trigger:** Owner completes US 02.01.01    
-* **Precondition:** Owner adds a habit to the Habit Event list. (US 02.01.01)    
+* **Precondition:** Owner adds a habit to the list of Habit Events. (US 02.01.01)    
 * **Postcondition:** A new habit event with a location is added to the system.    
 * **Basic Flow:**  
- 1 - Owner selects the save button on a new Habit Event they are creating.    
+ 1 - Owner selects the save option on a new Habit Event they are creating.    
  2 - System prompts owner if they would like to add their current location to the habit.    
  3 - Owner selects Yes.    
  4 - System adds the current location to the habit event.    
@@ -348,11 +348,11 @@
 **Use Case Name** View map of Habit Events    
 * **Participating Actors:** Owner    
 * **Goal:** View map of locations of Habit Events.    
-* **Trigger:** Owner selects the View Map button.    
+* **Trigger:** Owner selects the View Map option.    
 * **Precondition:** Owner is on the Habit History page.
 * **Postcondition:** Owner is on the map page with indicators for their Habit Events.
 * **Basic Flow:**  
- 1 - Owner selects the View Map button.    
+ 1 - Owner selects the View Map option.    
  2 - System displays map and marks locations of the owner's Habit Events.    
 
 ### UC 06.03
