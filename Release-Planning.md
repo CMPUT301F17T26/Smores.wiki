@@ -41,7 +41,7 @@ Deliverables
 
 * UC 03.01 - Create unique identifier
 
-* UC 04.01 - Select habit history tab
+* UC 04.01 - Select display containing a list of habit events
 
 
 
@@ -77,6 +77,6 @@ Deliverables
 
 Week Ending Nov. 3 | Project Part 4 Due (Monday Nov. 13) | Week Ending Nov. 17 | Week Ending Nov. 24 | Week Ending Dec. 1 | Project Part 5 Due (Dec. 4)
 ------------------ | ----------------------------------- | ------------------- | ------------------- | ------------------ | ---------------------------
-**Unique Identifier**  | **Select habit history tab**        | **Filter habit history**         | **Capture habit event location and show it** | **View friends events** | **Validation/Floater**
+**Unique Identifier**  | **Select display containing a list of habit events**        | **Filter habit history**         | **Capture habit event location and show it** | **View friends events** | **Validation/Floater**
 **Add/Edit/Delete new habit** | **Add/Edit/Delete new habit event** | **Send & Accept friend request** |                                              | **Wow factor** 
 **-** | **Represenation of Habit status**   | **Highlight nearby events**      | **Offline Behavior** 
