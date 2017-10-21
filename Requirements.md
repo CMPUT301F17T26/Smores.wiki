@@ -3,7 +3,6 @@
 ## Habits  
 
 ### UC 01.01  
-#### US 01.01.01 
 
 **Use Case Name** Add a new habit
 * **Participating Actors:** Owner
@@ -21,9 +20,10 @@
 * **Exceptions:**  
  5 - If some or all fields are not filled in, the system informs the user to complete the required fields.  
  6 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.    
+* **Related Artifacts:**  
+US 01.01.01
 
 ### UC 01.02
-#### US 01.02.01  
 
 **Use Case Name** Set days of the week
 * **Participating Actors:** Owner
@@ -39,10 +39,11 @@
 5 - System saves specific days to habit.    
 6 - System returns user to Habit list.     
 * **Exceptions:**   
-5 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded. 
+5 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.    
+* **Related Artifacts:**  
+US 01.02.01
 
 ### UC 01.03
-#### US 01.03.01  
 
 **Use Case Name** View details of a Habit
 * **Participating Actors:** Owner
@@ -54,9 +55,10 @@
 1 - Owner navigates to the Habit list.    
 2 - Owner selects a specific habit.    
 3 - System shows details of the habit.    
+* **Related Artifacts:**  
+US 01.03.01   
 
-### UC 01.04
-#### US 01.04.01, 01.06.01  
+### UC 01.04  
 
 **Use Case Name** Edit details of a habit
 * **Participating Actors:** Owner
@@ -77,10 +79,12 @@
 6 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded. 
 * **Constraints**  
 4 - Habit title must be shorter than 21 characters.  
-4 - Habit reason must be shorter than 31 characters.  
+4 - Habit reason must be shorter than 31 characters.    
+* **Related Artifacts:**  
+US 01.04.01    
+US 01.06.01
 
 ### UC 01.05
-#### US 01.05.01  
 
 **Use Case Name** Delete a Habit
 * **Participating Actors:** Owner
@@ -94,10 +98,11 @@
  3 - Owner selects the Delete Habit button.    
  4 - System deletes habit from Habit List.    
 * **Exceptions:**  
- 4 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.   
+ 4 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.    
+* **Related Artifacts:**  
+US 01.05.01     
 
 ### UC 01.06
-#### US 01.07.01  
 
 **Use Case Name** View Today's Habits
 * **Participating Actors:** Owner
@@ -108,9 +113,10 @@
 * **Basic Flow:**  
  1 - Owner navigates to the Today Tab.    
  2 - Habits are shown that need to be comepleted.   
+* **Related Artifacts:**  
+US 01.07.01    
 
-### UC 01.07
-#### US 01.08.01  
+### UC 01.07  
 
 **Use Case Name** Representation of Habit Status
 * **Participating Actors:** Owner
@@ -122,11 +128,12 @@
  1 - Owner navigates a specific Habit.    
  2 - System shows statistical representation of plan.    
  3 - System changes the colour of the statistical representation according to percentage amount.    
+* **Related Artifacts:**  
+US 01.08.01    
 
 ## Habit Events
 
-### UC 02.01
-#### US 02.01.01, 02.02.01, 02.03.01, 02.07.01        
+### UC 02.01    
 
 **Use Case Name** Add new habit event    
 * **Participating Actors:** Owner    
@@ -152,10 +159,14 @@
  3 - Comment must be shorter than 20 characters.    
  3 - Photograph must be less than 65536 bytes. 
 * **Include:**    
- Precondition - Select habit history tab.    
+ Precondition - Select habit history tab.   
+* **Related Artifacts:**  
+US 02.01.01    
+US 02.02.01    
+US 02.03.01    
+US 02.07.01    
 
 ### UC 02.02
-#### US 02.04.01  
 
 **Use Case Name** View habit event details    
 * **Participating Actors:** Owner    
@@ -167,10 +178,11 @@
  1 - Owner selects a habit event.    
  2 - System displays habit event details.    
 * **Include:**    
- Precondition -Select habit history tab.    
+ Precondition -Select habit history tab.   
+* **Related Artifacts:**  
+US 02.04.01     
 
-### UC 02.03
-#### US 02.05.01, 02.06.01, 06.01.01      
+### UC 02.03    
 
 **Use Case Name** Edit habit event    
 * **Participating Actors:** Owner    
@@ -200,11 +212,14 @@
 * **Include:**    
  Precondition - Select habit history tab.    
  2 - View habit event details.    
+* **Related Artifacts:**  
+US 02.05.01    
+US 02.06.01    
+US 06.01.01    
 
 ## Profile
 
 ### UC 03.01    
-#### US 03.01.01  
 
 **Use Case Name** Create unique identifier
 * **Participating Actors:** Owner  
@@ -221,12 +236,13 @@
  6 - System brings Owner to the Today tab.    
 * **Exceptions:**  
  4 - If no internet connection is possible, the system asks that the user create their identifier when a connection is possible.    
- 4 - If the identifier is already in use, system asks the user to enter a new identifier.    
+ 4 - If the identifier is already in use, system asks the user to enter a new identifier.   
+* **Related Artifacts:**  
+US 03.01.01     
 
 ## Habit History    
 
 ### UC 04.01
-#### US 04.01.01  
 
 **Use Case Name** Select habit history tab    
 * **Participating Actors:** Owner    
@@ -243,9 +259,10 @@
 * **Exceptions:**  
  2 - If the Owner's habit history is uninitialized, such as for a new user, a new instance should be created for them.    
  2 - If the server cannot be reached, local habit history should be retrived.    
+* **Related Artifacts:**  
+US 04.01.01    
 
 ### UC 04.02
-#### US 04.02.01, 04.03.01      
 
 **Use Case Name** Filter habit history    
 * **Participating Actors:** Owner    
@@ -266,12 +283,14 @@
  2 - Owner can filter by habit event type    
  2 - Owner can filter by comment text.         
 * **Includes:**  
- Precondition - Select habit history tab    
+ Precondition - Select habit history tab   
+* **Related Artifacts:**  
+US 04.02.01     
+US 04.03.01
 
 ## Habit Following and Sharing  
 
 ### UC 05.01
-#### US 05.01.01  
 
 **Use Case Name** Send a friend request.
 * **Participating Actors:** Owner, Friend
@@ -289,9 +308,10 @@
 * **Exceptions:**  
  4 - If no internet connection is possible, the system notifies that this feature is unavailable and to try again later.    
  4 - If no user exists with the given identifier, the system notifies the user, and prompts for a new identifier.    
+* **Related Artifacts:**  
+US 05.01.01    
 
 ### UC 05.02
-#### US 05.02.01  
 
 **Use Case Name** Accept a friend request.
 * **Participating Actors:** Owner, Friend
@@ -306,9 +326,10 @@
  4 - System records friendship for both users.    
 * **Exceptions:**  
  3 - If Owner selects Cancel, the system removes the prompt and does not record anything.    
+* **Related Artifacts:**  
+US 05.02.01    
 
 ### UC 05.03
-#### US 05.03.01  
 
 **Use Case Name** View friends' events.
 * **Participating Actors:** Owner
@@ -319,14 +340,15 @@
 * **Basic Flow:**  
  1 - System displays list of friends.    
  2 - Owner selects a friend.    
- 3 - System expands list to show Habit Events for the selected user, the most recent Event of each Habit.        
+ 3 - System expands list to show Habit Events for the selected user, the most recent Event of each Habit.     
 * **Exceptions:**  
  Pre - If Owner has no friends, system displays a suitable message (instead of an empty list).    
+* **Related Artifacts:**  
+US 05.03.01    
 
 ## Geolocation and Maps  
 
 ### UC 06.01
-#### US 06.01.01  
 
 **Use Case Name** Add a location to a habit event.    
 * **Participating Actors:** Owner    
@@ -341,9 +363,10 @@
  4 - System adds the current location to the habit event.    
 * **Exceptions:**  
  4 - If the current location could not be established, system informs owner, and owner selects try again, or cancel.
+* **Related Artifacts:**  
+US 06.01.01    
 
 ### UC 06.02
-#### US 06.02.01  
 
 **Use Case Name** View map of Habit Events    
 * **Participating Actors:** Owner    
@@ -353,10 +376,11 @@
 * **Postcondition:** Owner is on the map page with indicators for their Habit Events.
 * **Basic Flow:**  
  1 - Owner selects the View Map button.    
- 2 - System displays map and marks locations of the owner's Habit Events.    
+ 2 - System displays map and marks locations of the owner's Habit Events.
+* **Related Artifacts:**  
+US 06.02.01        
 
 ### UC 06.03
-#### US 06.03.01  
 
 **Use Case Name** Show locations of followed users.    
 * **Participating Actors:** Owner    
@@ -366,10 +390,11 @@
 * **Postcondition:** Map page displays indicators for locations of followed participants.    
 * **Basic Flow:**    
  1 - Owner selects View Friends checkbox.    
- 2 - System displays indicators for locations of followed participants on the map page.    
+ 2 - System displays indicators for locations of followed participants on the map page.  
+* **Related Artifacts:**  
+US 06.03.01      
 
 ### UC 06.04
-#### US 06.04.01  
 
 **Use Case Name** Highlight nearby Habit Events    
 * **Participating Actors:** Owner    
@@ -380,11 +405,12 @@
 * **Basic Flow:**  
  1 - Owner selects Nearby checkbox.    
  2 - System displays only indicators for Habit Events within 5 km from the current location.    
+* **Related Artifacts:**  
+US 06.04.01    
 
 ## Offline Behavior  
 
 ### UC 07.01
-#### US 07.01.01  
 
 **Use Case Name** Update after being offline
 * **Participating Actors:** Owner
@@ -397,3 +423,5 @@
  2 - System can not push changes to server.    
  3 - System stores the changes locally in a file.    
  4 - When connectivity is restored, system pushes the changes to the server.    
+* **Related Artifacts:**  
+US 07.01.01    
