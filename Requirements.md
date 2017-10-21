@@ -1,4 +1,4 @@
-display containing Today's habits# **_Requirements_**
+# **_Requirements_**
 
 ## Habits  
 
