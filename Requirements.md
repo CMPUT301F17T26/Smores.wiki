@@ -361,11 +361,11 @@ display containing Today's habits# **_Requirements_**
 **Use Case Name** Show locations of followed users.    
 * **Participating Actors:** Owner    
 * **Goal:** View locations of followed participants on map.    
-* **Trigger:** Owner selects View Friends checkbox.    
+* **Trigger:** Owner selects View Friends option.    
 * **Precondition:** Owner is on the map page.    
 * **Postcondition:** Map page displays indicators for locations of followed participants.    
 * **Basic Flow:**    
- 1 - Owner selects View Friends checkbox.    
+ 1 - Owner selects View Friends option.    
  2 - System displays indicators for locations of followed participants on the map page.    
 
 ### UC 06.04
@@ -374,11 +374,11 @@ display containing Today's habits# **_Requirements_**
 **Use Case Name** Highlight nearby Habit Events    
 * **Participating Actors:** Owner    
 * **Goal:** Highlight Habit Events within 5 km of current location.    
-* **Trigger:** Owner selects Nearby checkbox.    
+* **Trigger:** Owner selects Nearby option.    
 * **Precondition:** Owner is on the map page.    
 * **Postcondition:** Map page removes indicators for habit events further than 5 km away.    
 * **Basic Flow:**  
- 1 - Owner selects Nearby checkbox.    
+ 1 - Owner selects Nearby option.    
  2 - System displays only indicators for Habit Events within 5 km from the current location.    
 
 ## Offline Behavior  
