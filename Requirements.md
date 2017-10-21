@@ -14,12 +14,12 @@ display containing Today's habits# **_Requirements_**
 * **Basic Flow:**  
  1 - Owner navigates to the list of Habits.    
  2 - Owner selects the Add Habit option.    
- 3 - Owner enters title, reason and date to start fields.    
- 4 - Owner selects the Save Habit option.    
- 5 - System verifies the fields are filled in.     
+ 3 - Owner enters title, reason and date to start user inputs.    
+ 4 - Owner selects the option to save the habit.    
+ 5 - System verifies the user inputs are filled in.     
  6 - System adds the new habit to its list of existing habits.      
 * **Exceptions:**  
- 5 - If some or all fields are not filled in, the system informs the user to complete the required fields.  
+ 5 - If some or all user inputs are not filled in, the system informs the user to complete the required user inputs.  
  6 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.    
 
 ### UC 01.02
@@ -68,12 +68,12 @@ display containing Today's habits# **_Requirements_**
 1 - Owner navigates to the list of Habits.      
 2 - Owner selects a specific habit.      
 3 - Owner selects edit option.    
-4 - Owner enters fields they wish to edit.    
-5 - System verifies the fields are filled in.    
+4 - Owner enters user inputs they wish to edit.    
+5 - System verifies the user inputs are filled in.    
 6 - System saves edited details to existing habit.    
 7 - System returns user to list of Habits.    
 * **Exceptions:**   
-5 - If some or all fields are not filled in, the system informs the user to complete the required fields.  
+5 - If some or all user inputs are not filled in, the system informs the user to complete the required user inputs.  
 6 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.
 * **Constraints**  
 4 - Habit title must be shorter than 21 characters.  
