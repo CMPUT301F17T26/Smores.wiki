@@ -74,6 +74,7 @@ Deliverables
 
 
 **Rough Schedule**
+Each entry represents an independent task that can be completed in parallel with the other tasks in its column.
 
 Week Ending Nov. 3 | Project Part 4 Due (Monday Nov. 13) | Week Ending Nov. 17 | Week Ending Nov. 24 | Week Ending Dec. 1 | Project Part 5 Due (Dec. 4)
 ------------------ | ----------------------------------- | ------------------- | ------------------- | ------------------ | ---------------------------
