@@ -1,4 +1,4 @@
-# **_Requirements_**
+display containing Today's habits# **_Requirements_**
 
 ## Habits  
 
@@ -102,11 +102,11 @@
 **Use Case Name** View Today's Habits
 * **Participating Actors:** Owner
 * **Goal:** List Habits that need to be done for the current day.
-* **Trigger:** Owner selects Today Tab.
+* **Trigger:** Owner selects display containing Today's habits.
 * **Precondition:** There exists Habits for current day.
 * **Postcondition:** Habits are shown.
 * **Basic Flow:**  
- 1 - Owner navigates to the Today Tab.    
+ 1 - Owner navigates to the display containing Today's habits.    
  2 - Habits are shown that need to be comepleted.   
 
 ### UC 01.07
@@ -132,7 +132,7 @@
 * **Participating Actors:** Owner    
 * **Goal:** Owner wants to add a new habit event to their habit history    
 * **Trigger:** Owner selects the add habit event option    
-* **Precondition:** Habit history tab is selected.     
+* **Precondition:** display containing a list of habit events is selected.     
 * **Postcondition:** New habit event saved on server.    
 * **Basic Flow:**  
  1 - Owner selects the add habit event option    
@@ -152,7 +152,7 @@
  3 - Comment must be shorter than 20 characters.    
  3 - Photograph must be less than 65536 bytes.
 * **Include:**    
- Precondition - Select habit history tab.    
+ Precondition - Select display containing a list of habit events.    
 
 ### UC 02.02
 #### US 02.04.01  
@@ -161,13 +161,13 @@
 * **Participating Actors:** Owner    
 * **Goal:** Owner wants to view all information about a habit event.     
 * **Trigger:** Owner selects a habit event.     
-* **Precondition:** Habit event exists and habit history tab is selected.    
+* **Precondition:** Habit event exists and display containing a list of habit events is selected.    
 * **Postcondition:** Habit event information is displayed.    
 * **Basic Flow:**  
  1 - Owner selects a habit event.    
  2 - System displays habit event details.    
 * **Include:**    
- Precondition -Select habit history tab.    
+ Precondition -Select display containing a list of habit events.    
 
 ### UC 02.03
 #### US 02.05.01, 02.06.01, 06.01.01      
@@ -176,7 +176,7 @@
 * **Participating Actors:** Owner    
 * **Goal:** Owner wants to add a comment to a habit history event.    
 * **Trigger:** Owner selects a habit event.    
-* **Precondition:** Habit event exists and habit history tab is selected.    
+* **Precondition:** Habit event exists and display containing a list of habit events is selected.    
 * **Postcondition:** Modified habit event saved on server.    
 * **Basic Flow:**  
  1 - Owner selects a habit event.    
@@ -198,7 +198,7 @@
  3 - Comment must be shorter than 21 characters.    
  3 - Photograph must be less than 65536 bytes.     
 * **Include:**    
- Precondition - Select habit history tab.    
+ Precondition - Select display containing a list of habit events.    
  2 - View habit event details.    
 
 ## Profile
@@ -218,7 +218,7 @@
  3 - System asks Owner to enter an identifier.    
  4 - System verifies that the identifier is not in use by another user.    
  5 - System records identifier remotely and locally.    
- 6 - System brings Owner to the Today tab.    
+ 6 - System brings Owner to the display containing Today's habits.    
 * **Exceptions:**  
  4 - If no internet connection is possible, the system asks that the user create their identifier when a connection is possible.    
  4 - If the identifier is already in use, system asks the user to enter a new identifier.    
@@ -228,14 +228,14 @@
 ### UC 04.01
 #### US 04.01.01  
 
-**Use Case Name** Select habit history tab    
+**Use Case Name** Select display containing a list of habit events    
 * **Participating Actors:** Owner    
 * **Goal:** Owner wants to view their habit history    
-* **Trigger:** Owner selects the Habit History tab.    
-* **Precondition:** The Habit History tab selector is visible.    
+* **Trigger:** Owner selects the display containing a list of habit events.    
+* **Precondition:** The display containing a list of habit events selector is visible.    
 * **Postcondition:** Habit history displayed in a list.    
 * **Basic Flow:**  
- 1 - Owner selects to the habit history tab.    
+ 1 - Owner selects to the display containing a list of habit events.    
  2 - System retrieves Owner's habit history data.    
  3 - System formats the data into a list.    
  4 - System sorts the list in reverse chronological order.    
@@ -251,7 +251,7 @@
 * **Participating Actors:** Owner    
 * **Goal:** Owner wants to filter the habit history list.    
 * **Trigger:** Owner selects filter option.    
-* **Precondition:** Habit history tab is selected.    
+* **Precondition:** display containing a list of habit events is selected.    
 * **Postcondition:** Filtered habit history list displayed.    
 * **Basic Flow:**  
  1 - Owner selects the filter option.    
@@ -266,7 +266,7 @@
  2 - Owner can filter by habit event type    
  2 - Owner can filter by comment text.         
 * **Includes:**  
- Precondition - Select habit history tab    
+ Precondition - Select display containing a list of habit events    
 
 ## Habit Following and Sharing  
 
@@ -280,7 +280,7 @@
 * **Precondition:** Owner knows the identifier of the friend.    
 * **Postcondition:** The friend has received the request.
 * **Basic Flow:**  
- 1 - Owner navigates to the Social tab.    
+ 1 - Owner navigates to the display containing a list of friends habit events.    
  2 - Owner selects the Add Friend option.    
  3 - Owner enters the friend's identifier.    
  4 - System verifies that the identifier is an existing user.    
@@ -313,7 +313,7 @@
 **Use Case Name** View friends' events.
 * **Participating Actors:** Owner
 * **Goal:** See a list of habit statuses for friends.
-* **Trigger:** Owner navigates to Social tab.    
+* **Trigger:** Owner navigates to display containing a list of friends habit events.    
 * **Precondition:** Another user has sent a friend request to Owner.    
 * **Postcondition:** Owner is able to view Habit Events of friends.
 * **Basic Flow:**  
