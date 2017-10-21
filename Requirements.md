@@ -8,12 +8,12 @@
 **Use Case Name** Add a new habit
 * **Participating Actors:** Owner
 * **Goal:** Add a new habit to the system.  
-* **Trigger:** Owner selects the Add Habit button.
+* **Trigger:** Owner selects the Add Habit option.
 * **Precondition:** Owner knows the title, reason and date to start.   
 * **Postcondition:** A new habit is added to the system.
 * **Basic Flow:**  
  1 - Owner navigates to the Habit list.    
- 2 - Owner selects the Add Habit button.    
+ 2 - Owner selects the Add Habit option.    
  3 - Owner enters title, reason and date to start fields.    
  4 - Owner selects the Save Habit button.    
  5 - System verifies the fields are filled in.     
