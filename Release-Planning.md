@@ -69,15 +69,18 @@ Deliverables
 * UC 06.02 - View map of Habit events
 * UC 06.03 - Show locations of followed users
 
-* UC 06.04 - Highlght nearby Habit events
+* UC 06.04 - Highlight nearby Habit events
 * UC 07.01 - Offline Behavior
 
 
 **Rough Schedule**
-Each entry represents an independent task that can be completed in parallel with the other tasks in its column.
+Each entry represents an independent task that can be completed in parallel with the other tasks in its column. The schedule was developed with a Project Dependancy Plan, outlined below (image).
 
 Week Ending Nov. 3 | Project Part 4 Due (Monday Nov. 13) | Week Ending Nov. 17 | Week Ending Nov. 24 | Week Ending Dec. 1 | Project Part 5 Due (Dec. 4)
 ------------------ | ----------------------------------- | ------------------- | ------------------- | ------------------ | ---------------------------
 **Unique Identifier**  | **Select display containing a list of habit events**        | **Filter habit history**         | **Highlight nearby events** | **View friends events** | **Validation/Floater**
 **Add/Edit/Delete new habit** | **Capture habit event location and show it** | **Send & Accept friend request** |                                              | **Wow factor** 
 **Add/Edit/Delete new habit event** | **Represenation of Habit status**   | **-**      | **Offline Behavior** 
+
+### Project Dependancy Plan
+[[/images/Project_Dependancy.png|Project Dependancy Plan]]
