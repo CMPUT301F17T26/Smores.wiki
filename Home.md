@@ -1,3 +1,3 @@
-![Smores!](/images/Smores-icon.png "Smores")
+![Smores!](/images/Smoreslogo.png "Smores")
 # Welcome to the Smores Wiki! 
 
