@@ -1,0 +1,1 @@
+Javadoc can be found [here](https://github.com/CMPUT301F17T26/Smores/tree/features/habit/doc/javadoc)
