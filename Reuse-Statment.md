@@ -20,5 +20,8 @@
 * Base64 decode/encode is used for storing image
 * Friend's Repository Referenced: https://github.com/CMPUT301W16T07/TeamName/blob/ab221574e46afc811afdd144a9b2b0ee8d4951e4/TutorTrader/app/src/main/java/com/teamname/tutortrader/Session.java 
 
+**Robotium**
+* Robotium used for intent testing our application
+* Reference: https://github.com/RobotiumTech/robotium 
 
 
