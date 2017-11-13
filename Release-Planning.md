@@ -17,10 +17,10 @@ Deliverables
 1. Address feedback from Project Part 3.    
 2. Develop prototype of application that covers about half the requirements.     
     a. Complete Profile and Habits user stories  
-    b. Complete Habit events user stories - including offline behavior   
-    c. View my habit events on a map - including filtering   
+    b. Complete Habit events user stories 
+    c. View my habit events on a map   
 3. Javadoc for model classes (public methods)
-4. Complete JUNit test cases for Model classes
+4. Update JUNit test cases for Model classes
 5. Intent test cases for the supported requirements
 6. Update UML Diagram(s) started in Project Part 3.
 7. Update Release Planning for Part 5.
@@ -33,7 +33,7 @@ Deliverables
 * UC 01.04 - Edit details of a habit
 * UC 01.05 - Delete a habit
 * UC 01.06 - View Today's Habits
-* UC 01.07 - Representation of Habit Status
+
 
 * UC 02.01 - Add a new habit event
 * UC 02.02 - View habit event details
@@ -42,7 +42,10 @@ Deliverables
 * UC 03.01 - Create unique identifier
 
 * UC 04.01 - Select display containing a list of habit events
+* UC 04.02 - Filter habit history
 
+* UC 06.01 - Add a location to a habit event
+* UC 06.02 - View map of Habit events
 
 
 **Project Part 5**   
@@ -59,18 +62,18 @@ Deliverables
 8. Create a video for promoting 
 
 ### Use Cases supported
-* UC 04.02 - Filter habit history
+
 
 * UC 05.01 - Send a friend request
 * UC 05.02 - Accept a friend request
 * UC 05.03 - View friends' events
 
-* UC 06.01 - Add a location to a habit event
-* UC 06.02 - View map of Habit events
+
 * UC 06.03 - Show locations of followed users
 
 * UC 06.04 - Highlight nearby Habit events
 * UC 07.01 - Offline Behavior
+* UC 01.07 - Representation of Habit Status
 
 
 **Rough Schedule**
