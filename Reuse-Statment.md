@@ -24,4 +24,17 @@
 * Robotium used for intent testing our application
 * Reference: https://github.com/RobotiumTech/robotium 
 
+**Offline Storage**
+* For detecting a change in the network, the class described here was used (in entirety): https://stackoverflow.com/questions/6169059/android-event-for-internet-connectivity-state-change
+* For simply checking if it exists (as an if statement): https://stackoverflow.com/questions/4238921/detect-whether-there-is-an-internet-connection-available-on-android
+
+**Notifications**
+* For generating daily notifications
+* Video Reference: https://www.youtube.com/watch?v=1fV9NmvxXJo&t=420s 
+
+**Filtering And Threading**
+* For filtering the habit history list by comment or habit
+* For implementing threading while the app uses networking calls
+* Reference: https://choudhary780.blogspot.ca/2017/03/how-to-use-filtering-on-recycleview-in.html 
+
 
