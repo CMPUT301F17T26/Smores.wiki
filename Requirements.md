@@ -28,18 +28,17 @@ US 01.01.01
 **Use Case Name** Set days of the week
 * **Participating Actors:** Owner
 * **Goal:** Add specific days to a habit
-* **Trigger:** Owner selects edit option on Habit.
+* **Trigger:** Owner selects an existing Habit.
 * **Precondition:** Owner knows the days of habit
 * **Postcondition:** A new plan is added to the specific days of the week
 * **Basic Flow:**  
 1 - Owner navigates to the list of Habits.      
-2 - Owner selects a specific habit.      
-3 - Owner selects edit option.    
-4 - Owner selects days of the week.    
-5 - System saves specific days to habit.    
-6 - System returns user to list of Habits.     
+2 - Owner selects a specific habit.       
+3 - Owner selects days of the week.    
+4 - System saves specific days to habit.    
+5 - System returns user to list of Habits.     
 * **Exceptions:**   
-5 - If there is no server connection, a local copy is stored. When a server connection is reestablished, the local copy is uploaded.    
+4 - If there is no server connection, a local copy is stored. When a server connection is reestablished, the local copy is uploaded.    
 * **Related Artifacts:**  
 US 01.02.01
 
@@ -63,23 +62,22 @@ US 01.03.01
 **Use Case Name** Edit details of a habit
 * **Participating Actors:** Owner
 * **Goal:** Edit details of a specific habit
-* **Trigger:** Owner selects edit option on Habit.
+* **Trigger:** Owner selects an existing Habit.
 * **Precondition:** Owner knows the details of habits they wish to change.
 * **Postcondition:** Details of the Habit are changed.
 * **Basic Flow:**  
 1 - Owner navigates to the list of Habits.      
 2 - Owner selects a specific habit.      
-3 - Owner selects edit option.    
-4 - Owner enters user inputs they wish to edit.    
-5 - System verifies the user inputs are filled in.    
-6 - System saves edited details to existing habit.    
-7 - System returns user to list of Habits.    
+3 - Owner enters user inputs they wish to edit.    
+4 - System verifies the user inputs are filled in.    
+5 - System saves edited details to existing habit.    
+6 - System returns user to list of Habits.    
 * **Exceptions:**   
-5 - If some or all user inputs are not filled in, the system informs the user to complete the required user inputs.  
-6 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.
+4 - If some or all user inputs are not filled in, the system informs the user to complete the required user inputs.  
+5 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.
 * **Constraints**  
-4 - Habit title must be shorter than 21 characters.  
-4 - Habit reason must be shorter than 31 characters.    
+3 - Habit title must be shorter than 21 characters.  
+3 - Habit reason must be shorter than 31 characters.    
 * **Related Artifacts:**  
 US 01.04.01    
 US 01.06.01
@@ -98,7 +96,7 @@ US 01.06.01
  3 - Owner selects the Delete Habit option.    
  4 - System deletes habit from list of Habits.    
 * **Exceptions:**  
- 4 - If there is no server connection, a local copy is stored. When a server connection is restablished, the local copy is uploaded.    
+ 4 - If there is no server connection, the operation is recorded. When a server connection is restablished, the modifications are made on the server.    
 * **Related Artifacts:**  
 US 01.05.01     
 
@@ -112,7 +110,7 @@ US 01.05.01
 * **Postcondition:** Habits are shown.
 * **Basic Flow:**  
  1 - Owner navigates to the display containing Today's habits.    
- 2 - Habits are shown that need to be comepleted.   
+ 2 - Habits are shown that need to be completed.   
 * **Related Artifacts:**  
 US 01.07.01    
 
@@ -127,7 +125,7 @@ US 01.07.01
 * **Basic Flow:**  
  1 - Owner navigates a specific Habit.    
  2 - System shows statistical representation of plan.    
- 3 - System changes the colour of the statistical representation according to percentage amount.    
+ 3 - System adjusts the visual statistical representation to reflect the percentage amount.    
 * **Related Artifacts:**  
 US 01.08.01    
 
@@ -274,13 +272,12 @@ US 04.01.01
 * **Postcondition:** Filtered habit history list displayed.    
 * **Basic Flow:**  
  1 - Owner selects the filter option.    
- 2 - Owner enters filters.    
- 3 - Owner presses done.    
- 4 - System retrieves the filtered list.    
- 5 - System displays the list on the screen.    
+ 2 - Owner enters filters.        
+ 3 - System filters the habit history list.    
+ 4 - System displays the list on the screen.    
 * **Exceptions:**  
- 4 - If the Owner's habit history is uninitialized, such as for a new user, a new instance should be created for them.    
- 4 - If the server cannot be reached, local habit history should be retrived and filtered.    
+ 3 - If the Owner's habit history is uninitialized, such as for a new user, a new instance should be created for them.    
+ 3 - If the server cannot be reached, local habit history should be retrived and filtered.    
 * **Extensions:**    
  2 - Owner can filter by habit event type    
  2 - Owner can filter by comment text.         
@@ -302,7 +299,7 @@ US 04.03.01
 * **Precondition:** Owner knows the identifier of the friend.    
 * **Postcondition:** The friend has received the request.
 * **Basic Flow:**  
- 1 - Owner navigates to the display containing a list of friends habit events.    
+ 1 - Owner navigates to the display containing a list of friend requests.    
  2 - Owner selects the Add Friend option.    
  3 - Owner enters the friend's identifier.    
  4 - System verifies that the identifier is an existing user.    
@@ -319,11 +316,11 @@ US 05.01.01
 **Use Case Name** Accept a friend request.
 * **Participating Actors:** Owner, Friend
 * **Goal:** Accept a friend request that has been sent.
-* **Trigger:** Owner opens the app.    
-* **Precondition:** Another user has sent a friend request to Owner.    
-* **Postcondition:** A friendship is established between Owner and friend.
+* **Trigger:** Owner navigates to the requests display.    
+* **Precondition:** Friend has sent a friend request to Owner.    
+* **Postcondition:** Friendship established between Owner and Friend.
 * **Basic Flow:**  
- 1 - Owner opens the app.    
+ 1 - Owner navigates to the requests display.    
  2 - System displays the friend request with friend's identifier.    
  3 - Owner selects Accept.    
  4 - System records friendship for both users.    
@@ -335,17 +332,16 @@ US 05.02.01
 ### UC 05.03
 
 **Use Case Name** View friends' events.
-* **Participating Actors:** Owner
+* **Participating Actors:** Owner, Friend
 * **Goal:** See a list of habit statuses for friends.
-* **Trigger:** Owner navigates to display containing a list of friends habit events.    
-* **Precondition:** Another user has sent a friend request to Owner.    
-* **Postcondition:** Owner is able to view Habit Events of friends.
+* **Trigger:** Owner navigates to display containing a list of Friends' habits.   
+* **Precondition:** Friends have accepted Owner's request     
+* **Postcondition:** Owner is able to view Friends' Habit Events .
 * **Basic Flow:**  
- 1 - System displays list of friends.    
- 2 - Owner selects a friend.    
- 3 - System expands list to show Habit Events for the selected user, the most recent Event of each Habit.     
+ 1 - Owner navigates to display containing a list of Friends' habits.     
+ 2 - System displays friends' habit list including the most recent Habit Events.  
 * **Exceptions:**  
- Pre - If Owner has no friends, system displays a suitable message (instead of an empty list).    
+ Pre - If Owner has no friends, system displays an empty list.    
 * **Related Artifacts:**  
 US 05.03.01    
 
@@ -356,19 +352,18 @@ US 05.03.01
 **Use Case Name** Add a location to a habit event.    
 * **Participating Actors:** Owner    
 * **Goal:** Add a location to a habit event.    
-* **Trigger:** Owner completes US 02.01.01    
-* **Precondition:** Owner adds a habit to the list of Habit Events. (US 02.01.01)    
-* **Postcondition:** A new habit event with a location is added to the system.    
+* **Trigger:** Owner selects a habit event   
+* **Precondition:** Owner has created a habit event.    
+* **Postcondition:** System adds a location to the selected habit event.    
 * **Basic Flow:**  
- 1 - Owner selects the save option on a new Habit Event they are creating.    
- 2 - System prompts owner if they would like to add their current location to the habit.    
- 3 - Owner selects Yes.    
+ 1 - Owner selects a habit event.    
+ 2 - System displays habit event details.
+ 3 - Owner selects option to add a location.    
  4 - System adds the current location to the habit event.    
 * **Exceptions:**  
- 4 - If the current location could not be established, system informs owner, and owner selects try again, or cancel.
+ 4 - If the current location could not be established, system informs Owner.
 * **Related Artifacts:**  
-US 06.01.01    
-US 02.01.01    
+US 06.01.01     
 
 ### UC 06.02
 
@@ -390,11 +385,11 @@ US 06.02.01
 **Use Case Name** Show locations of followed users.    
 * **Participating Actors:** Owner    
 * **Goal:** View locations of followed participants on map.    
-* **Trigger:** Owner selects View Friends option.    
+* **Trigger:** Owner navigates to the display containing friend habits.    
 * **Precondition:** Owner is on the map page.    
 * **Postcondition:** Map page displays indicators for locations of followed participants.    
 * **Basic Flow:**    
- 1 - Owner selects View Friends option.    
+ 1 - Owner selects map option.    
  2 - System displays indicators for locations of followed participants on the map page.  
 * **Related Artifacts:**  
 US 06.03.01      
@@ -404,13 +399,13 @@ US 06.03.01
 
 **Use Case Name** Highlight nearby Habit Events    
 * **Participating Actors:** Owner    
-* **Goal:** Highlight Habit Events within 5 km of current location.    
-* **Trigger:** Owner selects Nearby option.    
-* **Precondition:** Owner is on the map page.    
-* **Postcondition:** Map page removes indicators for habit events further than 5 km away.    
+* **Goal:** Nearby Habit Events higlighted.    
+* **Trigger:** Owner navigates to map page.    
+* **Precondition:** Location services is enabled.    
+* **Postcondition:** Map page visually differentiates nearby habit events.    
 * **Basic Flow:**  
- 1 - Owner selects Nearby option.    
- 2 - System displays only indicators for Habit Events within 5 km from the current location.    
+ 1 - Owner inputs nearby distance radius.    
+ 2 - System highlights nearby habit events.    
 * **Related Artifacts:**  
 US 06.04.01    
 
@@ -427,7 +422,7 @@ US 06.04.01
 * **Basic Flow:**  
  1 - Owner adds, edits, or deletes a habit.    
  2 - System can not push changes to server.    
- 3 - System stores the changes locally in a file.    
+ 3 - System records changes locally.    
  4 - When connectivity is restored, system pushes the changes to the server.    
 * **Related Artifacts:**  
 US 07.01.01    
