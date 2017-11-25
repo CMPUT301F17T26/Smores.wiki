@@ -1,3 +1,8 @@
+**Project Status**
+In summary we were ahead of or on track with our release schedule. We were able to implement all the required functionality of the app, fufilling all use cases  user stories and daily habit notifications as a wow factor. 
+
+More specifically, in project part 2 we specified the project requirements using use cases, prototyped a user interface formed an initial release plan and laid out the general activity structure of the app. In part 3 we created the UML diagram, test cases and implemented the initial model classes. In part 4 we developed a usable, interactive working prototype with more than half of the requirements and including documentation. In part 5 we completed the remainder of the app requirements, documentation and the app is now ready for release.
+
 **Project Part 2**  
 Deliverables   
 1. Initial draft of use cases  
