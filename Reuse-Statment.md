@@ -19,6 +19,7 @@
 **Image Storage**
 * Base64 decode/encode is used for storing image
 * Friend's Repository Referenced: https://github.com/CMPUT301W16T07/TeamName/blob/ab221574e46afc811afdd144a9b2b0ee8d4951e4/TutorTrader/app/src/main/java/com/teamname/tutortrader/Session.java 
+* For Bitmap rescaling: https://stackoverflow.com/questions/15124179/resizing-a-bitmap-to-a-fixed-value-but-without-changing-the-aspect-ratio 
 
 **Robotium**
 * Robotium used for intent testing our application
@@ -36,5 +37,6 @@
 * For filtering the habit history list by comment or habit
 * For implementing threading while the app uses networking calls
 * Reference: https://choudhary780.blogspot.ca/2017/03/how-to-use-filtering-on-recycleview-in.html 
+
 
 
