@@ -5,7 +5,8 @@ Blue boxes denote Model classes
 ### Design Patterns Used  
 1. Singleton Pattern for all Controller classes except ElasticSearchController
 2. Observer Pattern for Detecting changes in Online/Offline behavior
-3. Model-View-Controller pattern for the design of the entire application at large  
+3. Command Pattern for storing offline changes that happened with Habits and Habit Events (Add/Edit/Delete)
+4. Model-View-Controller pattern for the design of the entire application at large  
 
 
 
