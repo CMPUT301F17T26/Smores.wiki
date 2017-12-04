@@ -1,3 +1,5 @@
+### This re-use statement is final.
+
 **Elastic Search**   
 * Elastic Search used for storage needs of our application  
 * Elastic Search: https://www.elastic.co/    
@@ -38,5 +40,8 @@
 * For implementing threading while the app uses networking calls
 * Reference: https://choudhary780.blogspot.ca/2017/03/how-to-use-filtering-on-recycleview-in.html 
 
+**Video**
+* For creating the video, Adobe After Affects was used.
+* A template was used, however the original template was taken down from youtube, and the template linked here is the closest template to the one used: https://videohive.net/item/spirit-app-presentation-kit/18564252?s_rank=112 
 
 
